@@ -1,9 +1,11 @@
 # Tripartite Allosteric Mapping, Genetic Constraint, and Combination-Partner Pharmacovigilance of Human SHP2
 
 [![Verified Reproducible](https://github.com/jmbailey-bio/SHP2-Allosteric-Latch-Tunnel/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/SHP2-Allosteric-Latch-Tunnel/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24945966.svg)](https://doi.org/10.5281/zenodo.24945966)
 
 **Author:** Jacob M. Bailey (Independent Researcher, ORCID: [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772))  
 **Date:** December 7, 2026  
+**Zenodo Preprint DOI:** [10.5281/zenodo.24945966](https://doi.org/10.5281/zenodo.24945966)  
 
 ## Overview
 
