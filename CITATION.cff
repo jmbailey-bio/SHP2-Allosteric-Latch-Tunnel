@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this study, code, or datasets, please cite it as below."
+title: "Tripartite Allosteric Mapping, Genetic Constraint, and Combination-Partner Pharmacovigilance of Human SHP2"
+type: software
+authors:
+  - family-names: "Bailey"
+    given-names: "Jacob M."
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    affiliation: "Independent Researcher"
+    email: "jacob.michael.bailey@gmail.com"
+date-released: "2026-12-07"
+version: "1.0.0"
+license: "MIT"
+repository-code: "https://github.com/jmbailey-bio/SHP2-Allosteric-Latch-Tunnel"
+keywords:
+  - SHP2
+  - PTPN11
+  - allosteric inhibition
+  - covalent lysine
+  - Lys274
+  - pharmacovigilance
+  - FAERS
+  - ClinVar
+  - Open Targets
+  - RDKit

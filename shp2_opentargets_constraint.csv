@@ -1,0 +1,11 @@
+gene,ensembl_id,approved_name,lof_oe,lof_oe_lower,lof_oe_upper_loeuf,lof_pLI,lof_obs,lof_exp,lof_upper_bin6,mis_oe,mis_oe_upper,mis_z_score,syn_z_score,sm_tractability_flags,n_safety_liabilities
+PTPN11,ENSG00000179295,protein tyrosine phosphatase non-receptor type 11,0.0761,0.0417,0.1503,1.0,6,78.8,0,0.5183,0.5638,5.607,1.562,Advanced Clinical; Structure with Ligand; High-Quality Ligand; Druggable Family,1
+PTPN6,ENSG00000111679,protein tyrosine phosphatase non-receptor type 6,0.2208,0.1526,0.3273,1.0,18,81.5,0,0.6296,0.6779,4.452,0.333,High-Quality Ligand; Med-Quality Pocket,1
+SOS1,ENSG00000115904,SOS Ras/Rac guanine nucleotide exchange factor 1,0.1586,0.1156,0.2215,1.0,25,157.6,0,0.7736,0.8107,3.862,0.156,Structure with Ligand; High-Quality Ligand; High-Quality Pocket,0
+KRAS,ENSG00000133703,"KRas proto-oncogene, GTPase",0.0477,0.017,0.2264,0.9998,1,21.0,0,0.4825,0.5665,3.287,0.386,Approved Drug; Structure with Ligand; High-Quality Ligand,0
+NRAS,ENSG00000213281,"NRAS proto-oncogene, GTPase",0.2816,0.1542,0.5558,0.9316,6,21.3,1,0.6181,0.7101,2.477,-0.134,Advanced Clinical; Structure with Ligand; High-Quality Ligand,0
+BRAF,ENSG00000157764,"B-Raf proto-oncogene, serine/threonine kinase",0.153,0.1036,0.2323,1.0,16,104.6,0,0.5772,0.6197,5.52,1.02,Approved Drug; Structure with Ligand; High-Quality Ligand; High-Quality Pocket,1
+MAP2K1,ENSG00000169032,mitogen-activated protein kinase kinase 1,0.3452,0.2337,0.5243,0.9449,16,46.3,1,0.5291,0.586,4.477,0.114,Approved Drug; Structure with Ligand; High-Quality Ligand; High-Quality Pocket,0
+MAP2K2,ENSG00000126934,mitogen-activated protein kinase kinase 2,0.5494,0.3979,0.7727,0.0002,24,43.7,2,0.8293,0.895,1.734,-0.167,Approved Drug; Structure with Ligand; High-Quality Ligand; High-Quality Pocket,0
+EGFR,ENSG00000146648,epidermal growth factor receptor,0.4056,0.3284,0.5047,0.3891,58,143.0,1,0.8277,0.8664,2.919,-0.454,Approved Drug; Structure with Ligand; High-Quality Ligand; High-Quality Pocket,20
+GAB1,ENSG00000109458,GRB2 associated binding protein 1,0.2857,0.1993,0.4192,0.9999,19,66.5,0,0.8527,0.9064,1.841,0.254,High-Quality Ligand,0

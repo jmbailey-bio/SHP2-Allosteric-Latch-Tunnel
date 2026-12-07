@@ -1,0 +1,544 @@
+variant,res_num,wt_aa,alt_aa,clinvar_uid,clinvar_raw,clinvar_class,traits,domain,dist_autoinhib_iface_a,dist_tunnel_7jvm_a,dist_latch_29cy_a,dist_latch_6bmr_a,dist_groove_8s07_a,dist_nearest_allosteric_a,dist_cys459_a,open_6crf_ca_shift_a
+R4G,4,R,G,280283,Conflicting classifications of pathogenicity,Conflicting,PTPN11-related disorder; Metachondromatosis; LEOPARD syndrome 1,N-SH2_core,3.04,10.82,13.42,13.4,0.22,0.22,19.41,38.58
+R4Q,4,R,Q,2729546,Likely pathogenic,Pathogenic_LP,RASopathy,N-SH2_core,3.04,10.82,13.42,13.4,0.22,0.22,19.41,38.58
+W6C,6,W,C,2785856,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,N-SH2_core,4.75,15.62,12.09,11.92,4.2,4.2,21.8,44.63
+W6L,6,W,L,4614791,Uncertain significance,VUS,not provided; Cardiovascular phenotype,N-SH2_core,4.75,15.62,12.09,11.92,4.2,4.2,21.8,44.63
+N10D,10,N,D,838860,Uncertain significance,VUS,Cardiovascular phenotype; not provided; RASopathy,N-SH2_core,3.31,8.17,25.39,25.3,7.86,7.86,27.39,39.94
+N10H,10,N,H,1684677,Uncertain significance,VUS,Metachondromatosis,N-SH2_core,3.31,8.17,25.39,25.3,7.86,7.86,27.39,39.94
+N10S,10,N,S,2076362,Uncertain significance,VUS,not provided; RASopathy,N-SH2_core,3.31,8.17,25.39,25.3,7.86,7.86,27.39,39.94
+N10T,10,N,T,2705464,Uncertain significance,VUS,RASopathy; not provided,N-SH2_core,3.31,8.17,25.39,25.3,7.86,7.86,27.39,39.94
+N10Y,10,N,Y,2587734,Uncertain significance,VUS,RASopathy; Cardiovascular phenotype; not provided,N-SH2_core,3.31,8.17,25.39,25.3,7.86,7.86,27.39,39.94
+I11T,11,I,T,2704602,Uncertain significance,VUS,RASopathy,N-SH2_core,7.1,13.67,24.6,24.51,10.27,10.27,28.27,45.76
+T12A,12,T,A,1391673,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,N-SH2_core,9.99,17.09,26.9,26.82,12.98,12.98,30.19,52.06
+T12S,12,T,S,5018292,Uncertain significance,VUS,not provided,N-SH2_core,9.99,17.09,26.9,26.82,12.98,12.98,30.19,52.06
+V14L,14,V,L,3765968,Uncertain significance,VUS,not provided; Cardiovascular phenotype,N-SH2_core,14.8,22.23,28.74,28.67,17.17,17.17,32.46,59.59
+V14M,14,V,M,4532734,Uncertain significance,VUS,RASopathy; not provided,N-SH2_core,14.8,22.23,28.74,28.67,17.17,17.17,32.46,59.59
+N18D,18,N,D,3940392,Uncertain significance,VUS,Cardiovascular phenotype,N-SH2_core,18.18,23.67,28.27,28.11,19.42,19.42,36.21,58.68
+N18K,18,N,K,4614764,Uncertain significance,VUS,Cardiovascular phenotype,N-SH2_core,18.18,23.67,28.27,28.11,19.42,19.42,36.21,58.68
+N18S,18,N,S,135112,Benign,Benign_LB,RASopathy,N-SH2_core,18.18,23.67,28.27,28.11,19.42,19.42,36.21,58.68
+L19V,19,L,V,2815206,Uncertain significance,VUS,RASopathy,N-SH2_core,14.0,18.41,25.23,25.03,13.93,13.93,33.77,54.13
+T22A,22,T,A,981576,Uncertain significance,VUS,not specified; RASopathy; Noonan syndrome 1,N-SH2_core,20.62,24.63,27.86,27.67,20.67,20.67,39.8,59.71
+G24A,24,G,A,3940407,Uncertain significance,VUS,Cardiovascular phenotype,N-SH2_core,19.71,25.87,23.69,23.51,19.33,19.33,37.56,59.66
+D26N,26,D,N,4779397,Uncertain significance,VUS,RASopathy,N-SH2_core,20.91,30.4,19.81,19.68,20.81,19.81,36.21,70.62
+G27D,27,G,D,1163356,Uncertain significance,VUS,not provided,N-SH2_core,16.7,26.88,16.44,16.31,16.52,16.44,32.28,67.48
+F29V,29,F,V,4803083,Uncertain significance,VUS,RASopathy,N-SH2_core,11.04,21.19,12.65,12.48,10.24,10.24,26.68,57.5
+L30F,30,L,F,5019453,Uncertain significance,VUS,Juvenile myelomonocytic leukemia; Noonan syndrome 1; LEOPARD syndrome 1,N-SH2_core,11.61,19.06,17.6,17.51,10.19,10.19,26.3,51.66
+A31G,31,A,G,976032,Likely pathogenic,Pathogenic_LP,LEOPARD syndrome 1,N-SH2_core,8.75,16.34,16.33,16.25,7.45,7.45,23.03,49.32
+A31S,31,A,S,1706401,Uncertain significance,VUS,not provided,N-SH2_core,8.75,16.34,16.33,16.25,7.45,7.45,23.03,49.32
+K35E,35,K,E,935917,Uncertain significance,VUS,RASopathy; Cardiovascular phenotype,N-SH2_core,6.39,16.18,26.18,25.88,7.96,7.96,23.33,53.94
+K35I,35,K,I,2739660,Uncertain significance,VUS,RASopathy,N-SH2_core,6.39,16.18,26.18,25.88,7.96,7.96,23.33,53.94
+K35Q,35,K,Q,561739,Uncertain significance,VUS,Cardiovascular phenotype; not provided,N-SH2_core,6.39,16.18,26.18,25.88,7.96,7.96,23.33,53.94
+N37K,37,N,K,4738042,Uncertain significance,VUS,RASopathy,N-SH2_core,8.34,19.92,23.94,23.68,8.79,8.79,19.82,55.71
+P38T,38,P,T,4803084,Uncertain significance,VUS,RASopathy,N-SH2_core,6.85,18.2,24.11,23.88,7.46,7.46,17.67,49.3
+G39R,39,G,R,280367,Uncertain significance,VUS,not provided; RASopathy,N-SH2_core,5.45,17.33,19.59,19.36,6.45,6.45,15.76,45.89
+D40G,40,D,G,44595,Uncertain significance,VUS,not specified,N-SH2_core,7.39,18.07,20.45,20.17,7.09,7.09,17.48,50.65
+T42A,42,T,A,40482,Pathogenic,Pathogenic_LP,Cardiovascular phenotype; PTPN11-related disorder; Noonan syndrome and Noonan-related syndrome,N-SH2_core,10.29,20.39,18.65,18.58,9.43,9.43,21.89,55.58
+T42S,42,T,S,3573673,Likely pathogenic,Pathogenic_LP,not provided,N-SH2_core,10.29,20.39,18.65,18.58,9.43,9.43,21.89,55.58
+L43F,43,L,F,561500,Conflicting classifications of pathogenicity,Conflicting,Noonan syndrome 1; LEOPARD syndrome 1; Juvenile myelomonocytic leukemia,N-SH2_core,11.51,22.51,14.04,13.99,11.15,11.15,23.58,56.99
+L43V,43,L,V,1341338,Uncertain significance,VUS,Cardiovascular phenotype; LEOPARD syndrome 1; Noonan syndrome 1,N-SH2_core,11.51,22.51,14.04,13.99,11.15,11.15,23.58,56.99
+S44T,44,S,T,4803085,Uncertain significance,VUS,RASopathy,N-SH2_core,14.19,22.62,18.74,18.67,13.08,13.08,26.61,59.76
+V45I,45,V,I,1044883,Uncertain significance,VUS,not provided; RASopathy,N-SH2_core,15.54,25.64,16.57,16.51,15.15,15.15,28.08,63.76
+G49E,49,G,E,5027618,Uncertain significance,VUS,Cardiovascular phenotype,N-SH2_core,26.21,32.33,26.39,26.35,25.17,25.17,39.23,76.54
+G49R,49,G,R,1212983,Uncertain significance,VUS,not provided; Ewing sarcoma,N-SH2_core,26.21,32.33,26.39,26.35,25.17,25.17,39.23,76.54
+A50T,50,A,T,135113,Uncertain significance,VUS,RASopathy,N-SH2_core,23.12,30.63,24.28,24.23,22.16,22.16,35.54,74.37
+T52I,52,T,I,40484,Pathogenic,Pathogenic_LP,RASopathy,N-SH2_core,18.33,27.32,20.76,20.73,17.46,17.46,29.3,70.24
+T52N,52,T,N,3637656,Uncertain significance,VUS,RASopathy,N-SH2_core,18.33,27.32,20.76,20.73,17.46,17.46,29.3,70.24
+K55R,55,K,R,1397955,Uncertain significance,VUS,RASopathy,N-SH2_core,12.49,23.28,16.95,16.65,12.32,12.32,20.22,61.67
+I56T,56,I,T,477669,Likely pathogenic,Pathogenic_LP,Noonan syndrome and Noonan-related syndrome,N-SH2_core,8.58,20.47,14.48,14.19,9.38,9.38,16.74,55.93
+I56V,56,I,V,40485,Pathogenic,Pathogenic_LP,Noonan syndrome and Noonan-related syndrome,N-SH2_core,8.58,20.47,14.48,14.19,9.38,9.38,16.74,55.93
+Q57H,57,Q,H,981577,Likely pathogenic,Pathogenic_LP,Noonan syndrome,N-SH2_core,4.46,20.94,15.75,15.54,10.54,10.54,13.64,54.3
+N58D,58,N,D,40487,Pathogenic,Pathogenic_LP,PTPN11-related disorder; Male infertility with azoospermia or oligozoospermia due to single gene mutation; Noonan syndrome and Noonan-related syndrome,N-SH2_core,2.98,16.5,15.11,14.94,7.47,7.47,10.27,47.88
+N58H,58,N,H,40486,Pathogenic,Pathogenic_LP,PTPN11-related disorder; not provided; RASopathy,N-SH2_core,2.98,16.5,15.11,14.94,7.47,7.47,10.27,47.88
+N58K,58,N,K,40489,Pathogenic/Likely pathogenic,Pathogenic_LP,PTPN11-related disorder; LEOPARD syndrome 1; Noonan syndrome 1,N-SH2_core,2.98,16.5,15.11,14.94,7.47,7.47,10.27,47.88
+N58S,58,N,S,372483,Conflicting classifications of pathogenicity,Conflicting,PTPN11-related disorder; Cardiovascular phenotype; not provided,N-SH2_core,2.98,16.5,15.11,14.94,7.47,7.47,10.27,47.88
+N58Y,58,N,Y,181494,Pathogenic/Likely pathogenic,Pathogenic_LP,PTPN11-related disorder; RASopathy; not provided,N-SH2_core,2.98,16.5,15.11,14.94,7.47,7.47,10.27,47.88
+T59A,59,T,A,288033,Conflicting classifications of pathogenicity,Conflicting,Cardiovascular phenotype; not provided; Noonan syndrome 1,N-SH2_core,3.16,19.74,18.56,18.41,11.34,11.34,10.05,47.5
+G60A,60,G,A,40493,Pathogenic,Pathogenic_LP,PTPN11-related disorder; Noonan syndrome and Noonan-related syndrome; Cardiovascular phenotype,N-SH2_core,2.97,18.19,17.35,17.31,11.27,11.27,6.19,41.4
+G60C,60,G,C,41442,Pathogenic/Likely pathogenic,Pathogenic_LP,Congenital anomaly of kidney and urinary tract; Congenital heart disease; PTPN11-related disorder,N-SH2_core,2.97,18.19,17.35,17.31,11.27,11.27,6.19,41.4
+G60D,60,G,D,987743,Likely pathogenic,Pathogenic_LP,not provided,N-SH2_core,2.97,18.19,17.35,17.31,11.27,11.27,6.19,41.4
+G60R,60,G,R,372590,Conflicting classifications of pathogenicity,Conflicting,not provided; RASopathy,N-SH2_core,2.97,18.19,17.35,17.31,11.27,11.27,6.19,41.4
+G60S,60,G,S,40490,Pathogenic/Likely pathogenic,Pathogenic_LP,PTPN11-related disorder; Cardiovascular phenotype; Juvenile myelomonocytic leukemia,N-SH2_core,2.97,18.19,17.35,17.31,11.27,11.27,6.19,41.4
+G60V,60,G,V,55797,Pathogenic/Likely pathogenic,Pathogenic_LP,Noonan syndrome and Noonan-related syndrome; Noonan syndrome 1; LEOPARD syndrome 1,N-SH2_core,2.97,18.19,17.35,17.31,11.27,11.27,6.19,41.4
+D61A,61,D,A,179221,Pathogenic/Likely pathogenic,Pathogenic_LP,RASopathy; Noonan syndrome,N-SH2_core,3.3,19.65,13.41,13.4,12.49,12.49,5.37,42.07
+D61G,61,D,G,13330,Pathogenic,Pathogenic_LP,Noonan syndrome and Noonan-related syndrome; PTPN11-related disorder; Metachondromatosis,N-SH2_core,3.3,19.65,13.41,13.4,12.49,12.49,5.37,42.07
+D61H,61,D,H,40494,Pathogenic,Pathogenic_LP,Cardiovascular phenotype; PTPN11-related disorder; not provided,N-SH2_core,3.3,19.65,13.41,13.4,12.49,12.49,5.37,42.07
+D61N,61,D,N,40495,Pathogenic,Pathogenic_LP,PTPN11-related disorder; Cardiovascular phenotype; Noonan syndrome and Noonan-related syndrome,N-SH2_core,3.3,19.65,13.41,13.4,12.49,12.49,5.37,42.07
+D61V,61,D,V,40496,Pathogenic,Pathogenic_LP,RASopathy; Noonan syndrome 1,N-SH2_core,3.3,19.65,13.41,13.4,12.49,12.49,5.37,42.07
+D61Y,61,D,Y,228392,Conflicting classifications of pathogenicity,Conflicting,not provided; RASopathy; Noonan syndrome 1,N-SH2_core,3.3,19.65,13.41,13.4,12.49,12.49,5.37,42.07
+Y62C,62,Y,C,1781469,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,N-SH2_core,2.99,19.63,11.81,11.74,10.61,10.61,7.95,45.01
+Y62D,62,Y,D,13329,Pathogenic,Pathogenic_LP,RASopathy,N-SH2_core,2.99,19.63,11.81,11.74,10.61,10.61,7.95,45.01
+Y62H,62,Y,H,3337999,Likely pathogenic,Pathogenic_LP,Noonan syndrome,N-SH2_core,2.99,19.63,11.81,11.74,10.61,10.61,7.95,45.01
+Y62N,62,Y,N,1485945,Pathogenic/Likely pathogenic,Pathogenic_LP,RASopathy; PTPN11-related disorder; Noonan syndrome 1,N-SH2_core,2.99,19.63,11.81,11.74,10.61,10.61,7.95,45.01
+Y62S,62,Y,S,2756656,Likely pathogenic,Pathogenic_LP,RASopathy,N-SH2_core,2.99,19.63,11.81,11.74,10.61,10.61,7.95,45.01
+Y63C,63,Y,C,13333,Pathogenic,Pathogenic_LP,Noonan syndrome,N-SH2_core,3.45,13.39,10.96,10.76,3.88,3.88,11.29,48.66
+E69A,69,E,A,1997356,Likely pathogenic,Pathogenic_LP,RASopathy,N-SH2_core,2.78,24.76,6.99,6.64,14.69,6.99,16.09,60.21
+E69K,69,E,K,224414,Conflicting classifications of pathogenicity,Conflicting,Cardiovascular phenotype; not provided; Noonan syndrome 1,N-SH2_core,2.78,24.76,6.99,6.64,14.69,6.99,16.09,60.21
+E69Q,69,E,Q,40498,Pathogenic,Pathogenic_LP,RASopathy,N-SH2_core,2.78,24.76,6.99,6.64,14.69,6.99,16.09,60.21
+E69V,69,E,V,164997,Pathogenic/Likely pathogenic,Pathogenic_LP,Noonan syndrome; LEOPARD syndrome 1; Noonan syndrome 1,N-SH2_core,2.78,24.76,6.99,6.64,14.69,6.99,16.09,60.21
+K70R,70,K,R,44603,Pathogenic,Pathogenic_LP,RASopathy,N-SH2_core,3.59,22.6,6.83,6.69,13.95,6.83,12.18,53.93
+F71L,71,F,L,2582571,Likely pathogenic,Pathogenic_LP,LEOPARD syndrome 1; Noonan syndrome 1; Metachondromatosis,N-SH2_core,3.57,18.93,5.39,5.05,10.75,5.39,11.47,48.24
+F71V,71,F,V,181495,Pathogenic,Pathogenic_LP,not provided; Noonan syndrome 1,N-SH2_core,3.57,18.93,5.39,5.05,10.75,5.39,11.47,48.24
+A72D,72,A,D,4530409,,Other,,N-SH2_core,3.01,15.25,7.76,7.63,8.8,7.76,11.19,41.67
+A72G,72,A,G,13325,Pathogenic/Likely pathogenic,Pathogenic_LP,Noonan syndrome and Noonan-related syndrome; Cardiovascular phenotype; Metachondromatosis,N-SH2_core,3.01,15.25,7.76,7.63,8.8,7.76,11.19,41.67
+A72P,72,A,P,40500,Pathogenic/Likely pathogenic,Pathogenic_LP,PTPN11-related disorder; Autosomal dominant PTPN11-related disorders; Fetal anomalies with a likely genetic cause,N-SH2_core,3.01,15.25,7.76,7.63,8.8,7.76,11.19,41.67
+A72S,72,A,S,13324,Pathogenic,Pathogenic_LP,Cardiovascular phenotype; Noonan syndrome and Noonan-related syndrome; PTPN11-related disorder,N-SH2_core,3.01,15.25,7.76,7.63,8.8,7.76,11.19,41.67
+A72T,72,A,T,177754,Pathogenic/Likely pathogenic,Pathogenic_LP,Cardiovascular phenotype; PTPN11-related disorder; Noonan syndrome and Noonan-related syndrome,N-SH2_core,3.01,15.25,7.76,7.63,8.8,7.76,11.19,41.67
+A72V,72,A,V,41443,Pathogenic/Likely pathogenic,Pathogenic_LP,not provided; RASopathy,N-SH2_core,3.01,15.25,7.76,7.63,8.8,7.76,11.19,41.67
+T73A,73,T,A,2186260,Likely pathogenic,Pathogenic_LP,RASopathy,N-SH2_core,3.31,13.03,9.23,8.94,6.53,6.53,13.23,40.48
+T73I,73,T,I,13334,Pathogenic,Pathogenic_LP,PTPN11-related disorder; Noonan syndrome and Noonan-related syndrome; Cardiovascular phenotype,N-SH2_core,3.31,13.03,9.23,8.94,6.53,6.53,13.23,40.48
+T73P,73,T,P,40501,Pathogenic/Likely pathogenic,Pathogenic_LP,not provided; RASopathy; Noonan syndrome 1,N-SH2_core,3.31,13.03,9.23,8.94,6.53,6.53,13.23,40.48
+A75D,75,A,D,3427717,Uncertain significance,VUS,Cardiovascular phenotype,N-SH2_core,2.76,13.59,7.52,7.42,4.77,4.77,18.51,43.48
+A75G,75,A,G,3706355,Uncertain significance,VUS,RASopathy,N-SH2_core,2.76,13.59,7.52,7.42,4.77,4.77,18.51,43.48
+A75P,75,A,P,477671,Uncertain significance,VUS,RASopathy,N-SH2_core,2.76,13.59,7.52,7.42,4.77,4.77,18.51,43.48
+E76A,76,E,A,13339,Pathogenic,Pathogenic_LP,Autosomal dominant PTPN11-related disorders; not provided; Noonan syndrome 1,N-SH2_core,2.95,15.12,5.35,5.28,7.41,5.35,14.4,46.61
+E76D,76,E,D,40503,Pathogenic,Pathogenic_LP,Autosomal dominant PTPN11-related disorders; PTPN11-related disorder; Cardiovascular phenotype,N-SH2_core,2.95,15.12,5.35,5.28,7.41,5.35,14.4,46.61
+E76G,76,E,G,13338,Conflicting classifications of pathogenicity,Conflicting,not provided; Juvenile myelomonocytic leukemia; PTPN11-related disorder,N-SH2_core,2.95,15.12,5.35,5.28,7.41,5.35,14.4,46.61
+E76K,76,E,K,13336,Conflicting classifications of pathogenicity,Conflicting,PTPN11-related disorder; not provided; RASopathy,N-SH2_core,2.95,15.12,5.35,5.28,7.41,5.35,14.4,46.61
+E76Q,76,E,Q,181496,Pathogenic/Likely pathogenic,Pathogenic_LP,Noonan syndrome and Noonan-related syndrome; RASopathy; not provided,N-SH2_core,2.95,15.12,5.35,5.28,7.41,5.35,14.4,46.61
+E76V,76,E,V,13337,Pathogenic,Pathogenic_LP,Noonan syndrome and Noonan-related syndrome; PTPN11-related disorder; RASopathy,N-SH2_core,2.95,15.12,5.35,5.28,7.41,5.35,14.4,46.61
+Q79H,79,Q,H,2025797,Likely pathogenic,Pathogenic_LP,RASopathy,N-SH2_core,3.7,18.35,3.39,3.19,9.99,3.39,21.09,53.0
+Q79K,79,Q,K,44605,Likely pathogenic,Pathogenic_LP,RASopathy; not provided; Noonan syndrome,N-SH2_core,3.7,18.35,3.39,3.19,9.99,3.39,21.09,53.0
+Q79P,79,Q,P,2735977,Pathogenic,Pathogenic_LP,RASopathy,N-SH2_core,3.7,18.35,3.39,3.19,9.99,3.39,21.09,53.0
+Q79R,79,Q,R,13340,Pathogenic,Pathogenic_LP,PTPN11-related disorder; Noonan syndrome and Noonan-related syndrome; Monogenic short statue,N-SH2_core,3.7,18.35,3.39,3.19,9.99,3.39,21.09,53.0
+M82I,82,M,I,1497420,Uncertain significance,VUS,not provided; RASopathy,N-SH2_core,7.74,21.1,6.55,6.47,11.53,6.55,25.76,61.5
+M82V,82,M,V,40504,Uncertain significance,VUS,RASopathy,N-SH2_core,7.74,21.1,6.55,6.47,11.53,6.55,25.76,61.5
+E83A,83,E,A,4147349,Uncertain significance,VUS,Cardiovascular phenotype,N-SH2_core,8.39,23.16,3.78,3.68,14.66,3.78,26.08,64.17
+H85N,85,H,N,4147348,Uncertain significance,VUS,Cardiovascular phenotype,N-SH2_core,10.87,29.89,9.15,9.58,20.11,9.15,28.67,72.6
+H85R,85,H,R,3637657,Uncertain significance,VUS,RASopathy,N-SH2_core,10.87,29.89,9.15,9.58,20.11,9.15,28.67,72.6
+G86R,86,G,R,1425818,Uncertain significance,VUS,RASopathy; Juvenile myelomonocytic leukemia; LEOPARD syndrome 1,N-SH2_core,10.5,32.24,10.18,12.56,21.74,10.18,28.54,75.65
+K91R,91,K,R,224415,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy; not specified,N-SH2_core,17.07,35.8,19.7,21.01,24.56,19.7,29.25,
+N92K,92,N,K,1516052,Uncertain significance,VUS,RASopathy,N-SH2_core,18.51,38.74,19.95,22.37,27.46,19.95,31.82,
+D94G,94,D,G,1431950,Uncertain significance,VUS,RASopathy; not provided,N-SH2_core,15.61,35.51,16.7,18.6,23.93,16.7,30.85,84.98
+D94V,94,D,V,1698190,Uncertain significance,VUS,not provided; RASopathy,N-SH2_core,15.61,35.51,16.7,18.6,23.93,16.7,30.85,84.98
+V95I,95,V,I,1487290,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,N-SH2_core,14.63,34.06,14.31,16.75,22.55,14.31,31.53,79.99
+E97K,97,E,K,1502687,Uncertain significance,VUS,not provided; RASopathy; Juvenile myelomonocytic leukemia,N-SH2_core,15.92,29.18,14.57,14.53,17.91,14.57,30.54,70.88
+E97Q,97,E,Q,40505,Uncertain significance,VUS,Juvenile myelomonocytic leukemia; Metachondromatosis; Noonan syndrome 1,N-SH2_core,15.92,29.18,14.57,14.53,17.91,14.57,30.54,70.88
+E97V,97,E,V,1196553,Uncertain significance,VUS,Cardiovascular phenotype; not provided; RASopathy,N-SH2_core,15.92,29.18,14.57,14.53,17.91,14.57,30.54,70.88
+L98P,98,L,P,3338722,Uncertain significance,VUS,not provided; Cardiovascular phenotype,N-SH2_core,12.4,24.09,11.48,11.42,12.7,11.48,25.54,63.9
+P101L,101,P,L,2587732,Uncertain significance,VUS,RASopathy; Cardiovascular phenotype; Juvenile myelomonocytic leukemia,N-SH2_core,11.09,20.52,13.29,13.07,10.91,10.91,29.97,52.49
+P101S,101,P,S,2501368,Uncertain significance,VUS,not provided,N-SH2_core,11.09,20.52,13.29,13.07,10.91,10.91,29.97,52.49
+P101T,101,P,T,5027645,Uncertain significance,VUS,Cardiovascular phenotype,N-SH2_core,11.09,20.52,13.29,13.07,10.91,10.91,29.97,52.49
+A105P,105,A,P,4614762,Uncertain significance,VUS,Cardiovascular phenotype,Linker_L1,10.08,10.94,24.21,23.97,10.31,10.31,32.95,34.62
+D106A,106,D,A,40506,Pathogenic,Pathogenic_LP,PTPN11-related disorder; Noonan syndrome and Noonan-related syndrome; not provided,Linker_L1,6.08,7.28,24.38,24.51,7.97,7.28,30.66,30.17
+D106E,106,D,E,3063683,Uncertain significance,VUS,not specified,Linker_L1,6.08,7.28,24.38,24.51,7.97,7.28,30.66,30.17
+D106G,106,D,G,978850,Likely pathogenic,Pathogenic_LP,PTPN11-related disorder; Autism spectrum disorder,Linker_L1,6.08,7.28,24.38,24.51,7.97,7.28,30.66,30.17
+T108I,108,T,I,1803533,Uncertain significance,VUS,not provided,Linker_L1,4.1,2.16,25.22,25.38,8.1,2.16,28.2,22.21
+S109P,109,S,P,981581,Uncertain significance,VUS,Noonan syndrome and Noonan-related syndrome,Linker_L1,4.98,4.27,21.34,21.53,4.09,4.09,25.48,20.06
+E110A,110,E,A,40508,Pathogenic/Likely pathogenic,Pathogenic_LP,Cardiovascular phenotype; not provided; not specified,Linker_L1,5.33,2.96,20.36,20.62,7.01,2.96,27.76,18.0
+E110D,110,E,D,561745,Conflicting classifications of pathogenicity,Conflicting,RASopathy; not provided,Linker_L1,5.33,2.96,20.36,20.62,7.01,2.96,27.76,18.0
+E110G,110,E,G,1339747,Conflicting classifications of pathogenicity,Conflicting,PTPN11-related disorder; Noonan syndrome 1; Metachondromatosis,Linker_L1,5.33,2.96,20.36,20.62,7.01,2.96,27.76,18.0
+E110K,110,E,K,40507,Pathogenic/Likely pathogenic,Pathogenic_LP,Paediatric disorders; Noonan syndrome and Noonan-related syndrome; Cardiovascular phenotype,Linker_L1,5.33,2.96,20.36,20.62,7.01,2.96,27.76,18.0
+G115E,115,G,E,3769655,Uncertain significance,VUS,not provided,C-SH2,11.79,5.2,31.91,32.04,15.92,5.2,34.67,16.68
+H116N,116,H,N,561620,Uncertain significance,VUS,not provided,C-SH2,10.53,3.77,32.7,32.8,13.77,3.77,32.04,18.88
+H116Q,116,H,Q,503544,Conflicting classifications of pathogenicity,Conflicting,Cardiovascular phenotype; not provided; not specified,C-SH2,10.53,3.77,32.7,32.8,13.77,3.77,32.04,18.88
+H116Y,116,H,Y,5038380,Uncertain significance,VUS,Noonan syndrome 1,C-SH2,10.53,3.77,32.7,32.8,13.77,3.77,32.04,18.88
+L117V,117,L,V,3637658,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,C-SH2,15.76,8.27,34.36,34.5,20.04,8.27,36.7,15.12
+E121A,121,E,A,2686007,Likely pathogenic,Pathogenic_LP,Male infertility with azoospermia or oligozoospermia due to single gene mutation,C-SH2,21.46,11.95,37.38,37.42,23.66,11.95,38.81,14.33
+E121D,121,E,D,4843870,Uncertain significance,VUS,Cardiovascular phenotype,C-SH2,21.46,11.95,37.38,37.42,23.66,11.95,38.81,14.33
+E123D,123,E,D,280278,Uncertain significance,VUS,not provided; RASopathy,C-SH2,24.34,14.48,37.35,37.32,25.98,14.48,41.48,9.92
+K124N,124,K,N,5027616,Uncertain significance,VUS,Cardiovascular phenotype,C-SH2,25.92,14.33,37.2,37.13,26.72,14.33,39.59,14.97
+T127I,127,T,I,4803086,Uncertain significance,VUS,RASopathy,C-SH2,27.23,15.22,35.68,35.6,26.9,15.22,40.21,16.2
+K129E,129,K,E,4614773,Uncertain significance,VUS,not provided; Cardiovascular phenotype,C-SH2,23.6,10.21,30.7,30.52,21.72,10.21,31.24,15.41
+K129N,129,K,N,981582,Uncertain significance,VUS,Noonan syndrome,C-SH2,23.6,10.21,30.7,30.52,21.72,10.21,31.24,15.41
+G130R,130,G,R,4885699,Uncertain significance,VUS,not provided,C-SH2,25.04,13.27,30.94,30.77,24.36,13.27,36.59,14.3
+K131R,131,K,R,44607,Likely benign,Benign_LB,RASopathy,C-SH2,22.5,11.36,24.7,24.42,23.22,11.36,33.45,18.76
+H132P,132,H,P,981583,Uncertain significance,VUS,Noonan syndrome,C-SH2,22.78,15.15,26.92,26.75,24.41,15.15,37.86,20.49
+H132R,132,H,R,3940427,Uncertain significance,VUS,Cardiovascular phenotype,C-SH2,22.78,15.15,26.92,26.75,24.41,15.15,37.86,20.49
+G133S,133,G,S,1736690,Uncertain significance,VUS,Cardiovascular phenotype,C-SH2,18.86,13.53,25.85,25.82,20.9,13.53,36.66,18.69
+E139D,139,E,D,40513,Pathogenic,Pathogenic_LP,Noonan syndrome,C-SH2,10.53,7.28,34.32,34.5,17.15,7.28,36.66,19.16
+E139G,139,E,G,2095543,Likely pathogenic,Pathogenic_LP,RASopathy,C-SH2,10.53,7.28,34.32,34.5,17.15,7.28,36.66,19.16
+S140C,140,S,C,409673,Uncertain significance,VUS,RASopathy,C-SH2,17.01,12.85,37.47,37.81,22.2,12.85,42.32,
+D146V,146,D,V,4855471,Uncertain significance,VUS,Noonan syndrome 1,C-SH2,17.02,13.51,36.55,36.94,21.7,13.51,42.76,25.1
+F147C,147,F,C,561792,Uncertain significance,VUS,not provided; RASopathy; Cardiovascular phenotype,C-SH2,13.3,9.75,33.08,33.32,17.23,9.75,38.54,19.06
+V148A,148,V,A,2497921,Uncertain significance,VUS,Cardiovascular phenotype; not provided,C-SH2,17.0,12.18,32.79,33.04,20.28,12.18,40.2,12.93
+S150C,150,S,C,2582167,Uncertain significance,VUS,Cardiovascular phenotype; not provided,C-SH2,18.41,12.93,30.67,30.77,21.36,12.93,39.22,4.8
+V151L,151,V,L,3637660,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,C-SH2,18.56,15.15,29.52,29.55,22.83,15.15,40.73,8.67
+R152C,152,R,C,3940396,Uncertain significance,VUS,Cardiovascular phenotype,C-SH2,21.97,15.9,30.31,30.25,24.54,15.9,40.15,11.91
+R152G,152,R,G,4803087,Uncertain significance,VUS,RASopathy,C-SH2,21.97,15.9,30.31,30.25,24.54,15.9,40.15,11.91
+R152H,152,R,H,40514,Uncertain significance,VUS,Cardiovascular phenotype; Juvenile myelomonocytic leukemia; Metachondromatosis,C-SH2,21.97,15.9,30.31,30.25,24.54,15.9,40.15,11.91
+R152L,152,R,L,4614778,Uncertain significance,VUS,Cardiovascular phenotype,C-SH2,21.97,15.9,30.31,30.25,24.54,15.9,40.15,11.91
+T153I,153,T,I,5027612,Uncertain significance,VUS,Cardiovascular phenotype,C-SH2,23.54,19.06,31.24,31.18,27.49,19.06,43.05,17.48
+G154A,154,G,A,451613,Uncertain significance,VUS,Cardiovascular phenotype; not provided; RASopathy,C-SH2,27.17,20.98,32.27,32.04,29.88,20.98,43.69,
+G154D,154,G,D,4292452,Uncertain significance,VUS,Noonan syndrome 1,C-SH2,27.17,20.98,32.27,32.04,29.88,20.98,43.69,
+G154S,154,G,S,1302952,Uncertain significance,VUS,not provided,C-SH2,27.17,20.98,32.27,32.04,29.88,20.98,43.69,
+D156G,156,D,G,3574258,Uncertain significance,VUS,Juvenile myelomonocytic leukemia; Metachondromatosis; Noonan syndrome 1,C-SH2,29.96,18.85,33.51,33.23,30.43,18.85,41.39,
+D156V,156,D,V,3940432,Uncertain significance,VUS,Cardiovascular phenotype,C-SH2,29.96,18.85,33.51,33.23,30.43,18.85,41.39,
+D156Y,156,D,Y,2725104,Uncertain significance,VUS,RASopathy,C-SH2,29.96,18.85,33.51,33.23,30.43,18.85,41.39,
+K157R,157,K,R,1024113,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,C-SH2,26.85,13.07,30.25,29.97,26.13,13.07,35.28,
+G158A,158,G,A,488168,Uncertain significance,VUS,LEOPARD syndrome 1; Metachondromatosis; Noonan syndrome 1,C-SH2,29.95,16.81,34.19,33.95,29.15,16.81,39.3,
+G158V,158,G,V,2769483,Uncertain significance,VUS,RASopathy,C-SH2,29.95,16.81,34.19,33.95,29.15,16.81,39.3,
+G158W,158,G,W,5027641,Uncertain significance,VUS,Cardiovascular phenotype,C-SH2,29.95,16.81,34.19,33.95,29.15,16.81,39.3,
+E159D,159,E,D,3784974,Uncertain significance,VUS,Cardiovascular phenotype,C-SH2,31.38,18.62,37.72,37.49,30.82,18.62,41.07,
+S160N,160,S,N,1486687,Uncertain significance,VUS,RASopathy; Cardiovascular phenotype,C-SH2,33.48,22.68,39.04,38.81,33.96,22.68,45.24,
+N161K,161,N,K,4827563,Uncertain significance,VUS,Cardiovascular phenotype,C-SH2,37.1,26.15,42.89,42.65,37.59,26.15,48.76,
+N161S,161,N,S,4803088,Uncertain significance,VUS,RASopathy,C-SH2,37.1,26.15,42.89,42.65,37.59,26.15,48.76,
+D162E,162,D,E,4614763,Uncertain significance,VUS,Cardiovascular phenotype,C-SH2,35.46,25.63,40.0,39.71,36.67,25.63,48.37,
+D162N,162,D,N,3940415,Uncertain significance,VUS,Cardiovascular phenotype,C-SH2,35.46,25.63,40.0,39.71,36.67,25.63,48.37,
+G163C,163,G,C,2423580,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,C-SH2,33.91,26.88,40.97,40.8,36.67,26.88,50.37,
+G163D,163,G,D,2580757,Uncertain significance,VUS,not provided,C-SH2,33.91,26.88,40.97,40.8,36.67,26.88,50.37,
+G163S,163,G,S,181497,Conflicting classifications of pathogenicity,Conflicting,Cardiovascular phenotype; not specified; not provided,C-SH2,33.91,26.88,40.97,40.8,36.67,26.88,50.37,
+V167A,167,V,A,2196325,Uncertain significance,VUS,RASopathy; Noonan syndrome 1,C-SH2,24.64,16.97,36.0,36.03,26.96,16.97,43.43,7.95
+T168A,168,T,A,860745,Conflicting classifications of pathogenicity,Conflicting,RASopathy; not provided,C-SH2,21.99,17.59,34.53,34.63,25.89,17.59,44.11,5.12
+T168I,168,T,I,3574259,Uncertain significance,VUS,Juvenile myelomonocytic leukemia; Metachondromatosis; Noonan syndrome 1,C-SH2,21.99,17.59,34.53,34.63,25.89,17.59,44.11,5.12
+T168S,168,T,S,1305307,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy; not provided,C-SH2,21.99,17.59,34.53,34.63,25.89,17.59,44.11,5.12
+M171I,171,M,I,3574260,Uncertain significance,VUS,Juvenile myelomonocytic leukemia; Metachondromatosis; Noonan syndrome 1,C-SH2,20.73,18.2,35.18,35.51,24.45,18.2,45.91,15.06
+R173C,173,R,C,1745844,Uncertain significance,VUS,Fetal anomalies with a likely genetic cause; not provided; Cardiovascular phenotype,C-SH2,19.79,18.15,35.03,35.5,22.59,18.15,45.23,26.36
+R173H,173,R,H,856249,Uncertain significance,VUS,not provided; Noonan syndrome 1; Cardiovascular phenotype,C-SH2,19.79,18.15,35.03,35.5,22.59,18.15,45.23,26.36
+R173L,173,R,L,2686008,Likely pathogenic,Pathogenic_LP,Male infertility with azoospermia or oligozoospermia due to single gene mutation,C-SH2,19.79,18.15,35.03,35.5,22.59,18.15,45.23,26.36
+R173P,173,R,P,450356,Likely pathogenic,Pathogenic_LP,not provided,C-SH2,19.79,18.15,35.03,35.5,22.59,18.15,45.23,26.36
+C174Y,174,C,Y,2435283,Uncertain significance,VUS,Juvenile myelomonocytic leukemia; Metachondromatosis; LEOPARD syndrome 1,C-SH2,19.35,16.65,35.4,35.15,21.0,16.65,43.59,31.32
+E176G,176,E,G,3907724,Uncertain significance,VUS,not provided,C-SH2,22.18,21.16,35.2,34.95,23.45,21.16,46.28,
+L177R,177,L,R,3637661,Uncertain significance,VUS,RASopathy,C-SH2,17.62,17.31,31.63,31.38,19.12,17.31,41.57,
+L177V,177,L,V,3574261,Uncertain significance,VUS,Juvenile myelomonocytic leukemia; Metachondromatosis; Noonan syndrome 1,C-SH2,17.62,17.31,31.63,31.38,19.12,17.31,41.57,
+D180N,180,D,N,2066321,Uncertain significance,VUS,RASopathy; not provided,C-SH2,19.1,18.94,33.09,33.54,22.32,18.94,45.01,27.91
+E185D,185,E,D,3311379,Uncertain significance,VUS,Cardiovascular phenotype,C-SH2,18.62,22.25,27.43,27.61,22.14,22.14,44.08,35.43
+E185Q,185,E,Q,4918659,Uncertain significance,VUS,not provided,C-SH2,18.62,22.25,27.43,27.61,22.14,22.14,44.08,35.43
+E185V,185,E,V,2003804,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy; PTPN11-related disorder,C-SH2,18.62,22.25,27.43,27.61,22.14,22.14,44.08,35.43
+R186P,186,R,P,1482927,Uncertain significance,VUS,RASopathy,C-SH2,19.03,21.21,30.31,30.05,21.93,21.21,44.72,35.79
+R186Q,186,R,Q,1748415,Uncertain significance,VUS,RASopathy; Noonan syndrome 1; Juvenile myelomonocytic leukemia,C-SH2,19.03,21.21,30.31,30.05,21.93,21.21,44.72,35.79
+R186W,186,R,W,44609,Conflicting classifications of pathogenicity,Conflicting,Noonan syndrome and Noonan-related syndrome; Cardiovascular phenotype; not specified,C-SH2,19.03,21.21,30.31,30.05,21.93,21.21,44.72,35.79
+F187L,187,F,L,1677095,Uncertain significance,VUS,not specified,C-SH2,15.52,17.98,26.51,26.99,18.69,17.98,41.37,35.03
+D188G,188,D,G,1422308,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy; Juvenile myelomonocytic leukemia,C-SH2,14.37,16.43,26.32,26.07,16.08,16.08,39.06,37.86
+D188H,188,D,H,452559,Uncertain significance,VUS,not provided,C-SH2,14.37,16.43,26.32,26.07,16.08,16.08,39.06,37.86
+D188N,188,D,N,633382,Uncertain significance,VUS,not specified; Cardiovascular phenotype,C-SH2,14.37,16.43,26.32,26.07,16.08,16.08,39.06,37.86
+S189A,189,S,A,1327330,Uncertain significance,VUS,not provided,C-SH2,10.6,13.7,24.68,24.42,12.96,12.96,35.89,32.17
+L190F,190,L,F,3574262,Uncertain significance,VUS,Juvenile myelomonocytic leukemia; Metachondromatosis; Noonan syndrome 1,C-SH2,10.28,9.83,25.37,25.8,13.76,9.83,36.26,25.67
+T191R,191,T,R,3784944,Uncertain significance,VUS,Cardiovascular phenotype,C-SH2,6.39,10.32,20.95,21.39,9.81,9.81,32.27,26.49
+D192A,192,D,A,2080560,Uncertain significance,VUS,RASopathy,C-SH2,10.07,13.87,22.17,21.98,13.54,13.54,35.95,31.09
+D192G,192,D,G,1190424,Uncertain significance,VUS,not provided; Cardiovascular phenotype,C-SH2,10.07,13.87,22.17,21.98,13.54,13.54,35.95,31.09
+D192N,192,D,N,2785553,Uncertain significance,VUS,RASopathy,C-SH2,10.07,13.87,22.17,21.98,13.54,13.54,35.95,31.09
+D192Y,192,D,Y,3681808,Uncertain significance,VUS,RASopathy,C-SH2,10.07,13.87,22.17,21.98,13.54,13.54,35.95,31.09
+L193F,193,L,F,4862770,Uncertain significance,VUS,Cardiovascular phenotype,C-SH2,12.41,15.18,25.25,25.69,16.19,15.18,38.45,27.34
+V194L,194,V,L,3940421,Uncertain significance,VUS,Cardiovascular phenotype,C-SH2,9.99,11.56,23.14,23.47,14.88,11.56,35.3,22.79
+E195A,195,E,A,4803089,Uncertain significance,VUS,RASopathy,C-SH2,6.8,13.25,18.34,18.78,11.16,11.16,31.89,27.69
+E195D,195,E,D,3574263,Uncertain significance,VUS,Juvenile myelomonocytic leukemia; Metachondromatosis; Noonan syndrome 1,C-SH2,6.8,13.25,18.34,18.78,11.16,11.16,31.89,27.69
+E195K,195,E,K,1519552,Uncertain significance,VUS,RASopathy,C-SH2,6.8,13.25,18.34,18.78,11.16,11.16,31.89,27.69
+E195Q,195,E,Q,1908643,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,C-SH2,6.8,13.25,18.34,18.78,11.16,11.16,31.89,27.69
+H196R,196,H,R,1313003,Uncertain significance,VUS,RASopathy; not provided,C-SH2,13.08,17.23,22.6,22.97,17.58,17.23,38.38,30.93
+Y197C,197,Y,C,4079828,Uncertain significance,VUS,not provided; Cardiovascular phenotype,C-SH2,14.68,18.02,24.39,24.61,19.67,18.02,40.0,26.09
+Y197H,197,Y,H,3637663,Uncertain significance,VUS,RASopathy,C-SH2,14.68,18.02,24.39,24.61,19.67,18.02,40.0,26.09
+N200Y,200,N,Y,164998,Pathogenic/Likely pathogenic,Pathogenic_LP,Paediatric disorders; PTPN11-related disorder; not provided,C-SH2,16.39,21.72,23.72,23.93,22.71,21.72,41.82,31.89
+M202I,202,M,I,3637664,Uncertain significance,VUS,RASopathy,C-SH2,18.56,18.65,29.2,29.37,23.31,18.65,43.58,23.03
+M202L,202,M,L,2038883,Uncertain significance,VUS,RASopathy,C-SH2,18.56,18.65,29.2,29.37,23.31,18.65,43.58,23.03
+E204D,204,E,D,3940428,Uncertain significance,VUS,Cardiovascular phenotype,C-SH2,25.25,23.84,35.04,35.13,30.59,23.84,49.28,
+E204V,204,E,V,2810001,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,C-SH2,25.25,23.84,35.04,35.13,30.59,23.84,49.28,
+L206V,206,L,V,4380060,,Other,,C-SH2,29.96,31.03,39.08,39.07,36.82,31.03,54.69,
+L210I,210,L,I,2855032,Uncertain significance,VUS,RASopathy,C-SH2,18.31,19.22,27.94,28.02,23.94,19.22,42.17,18.57
+Q211R,211,Q,R,4825458,Uncertain significance,VUS,Cardiovascular phenotype,C-SH2,18.3,16.66,25.23,25.1,22.65,16.66,39.59,22.29
+L212H,212,L,H,5027628,Uncertain significance,VUS,Cardiovascular phenotype,C-SH2,13.65,14.36,22.22,22.27,19.0,14.36,35.99,19.76
+Q214L,214,Q,L,2100747,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,C-SH2,16.65,9.28,22.21,22.11,17.32,9.28,31.9,18.46
+Q214R,214,Q,R,4918660,Uncertain significance,VUS,not provided,C-SH2,16.65,9.28,22.21,22.11,17.32,9.28,31.9,18.46
+L216F,216,L,F,3344340,Uncertain significance,VUS,Cardiovascular phenotype,C-SH2,17.75,5.41,26.0,26.02,16.26,5.41,30.33,7.79
+T218A,218,T,A,503545,Uncertain significance,VUS,RASopathy; Inborn genetic diseases; not specified,C-SH2,16.36,3.12,28.26,28.24,15.64,3.12,28.15,1.55
+T218M,218,T,M,1949321,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,C-SH2,16.36,3.12,28.26,28.24,15.64,3.12,28.15,1.55
+T218S,218,T,S,496184,Uncertain significance,VUS,RASopathy; not provided,C-SH2,16.36,3.12,28.26,28.24,15.64,3.12,28.15,1.55
+R220C,220,R,C,1374480,Uncertain significance,VUS,RASopathy,C-SH2,19.56,6.17,27.71,27.49,17.75,6.17,26.39,1.33
+I221L,221,I,L,44610,Uncertain significance,VUS,not specified,PTP,21.71,9.23,31.39,31.24,18.36,9.23,25.02,1.34
+I221M,221,I,M,981584,Conflicting classifications of pathogenicity,Conflicting,PTPN11-related disorder; RASopathy; LEOPARD syndrome 1,PTP,21.71,9.23,31.39,31.24,18.36,9.23,25.02,1.34
+I221V,221,I,V,181498,Conflicting classifications of pathogenicity,Conflicting,LEOPARD syndrome 1; Noonan syndrome 1; Metachondromatosis,PTP,21.71,9.23,31.39,31.24,18.36,9.23,25.02,1.34
+I226M,226,I,M,5027624,Uncertain significance,VUS,Cardiovascular phenotype,PTP,20.88,13.79,33.15,32.97,18.47,13.79,22.88,1.2
+S228I,228,S,I,546460,Uncertain significance,VUS,Noonan syndrome 1; LEOPARD syndrome 1; Juvenile myelomonocytic leukemia,PTP,21.61,13.31,38.25,38.16,19.35,13.31,29.69,1.39
+R231Q,231,R,Q,2577713,Uncertain significance,VUS,Cardiovascular phenotype; not provided,PTP,17.52,13.21,37.33,37.25,16.51,13.21,27.61,1.39
+S234N,234,S,N,181765,Uncertain significance,VUS,Cardiovascular phenotype; not provided,PTP,12.4,11.61,35.12,35.02,12.81,11.61,25.48,1.57
+S234T,234,S,T,4614793,Uncertain significance,VUS,Cardiovascular phenotype,PTP,12.4,11.61,35.12,35.02,12.81,11.61,25.48,1.57
+E252K,252,E,K,3311381,Uncertain significance,VUS,noonan; Cardiovascular phenotype,PTP,3.62,5.9,20.12,20.22,0.63,0.63,19.85,1.22
+T253A,253,T,A,3940382,Uncertain significance,VUS,Cardiovascular phenotype,PTP,6.95,2.75,19.3,19.35,5.76,2.75,21.94,1.29
+T253I,253,T,I,4147390,Uncertain significance,VUS,Cardiovascular phenotype,PTP,6.95,2.75,19.3,19.35,5.76,2.75,21.94,1.29
+L254V,254,L,V,2572776,Uncertain significance,VUS,not provided,PTP,6.74,3.08,17.1,17.1,6.47,3.08,16.74,1.23
+Q256K,256,Q,K,561501,Pathogenic/Likely pathogenic,Pathogenic_LP,not provided; RASopathy,PTP,3.61,7.2,14.69,14.82,2.79,2.79,20.98,1.07
+Q256R,256,Q,R,40518,Pathogenic/Likely pathogenic,Pathogenic_LP,Cardiovascular phenotype; PTPN11-related disorder; Noonan syndrome with multiple lentigines,PTP,3.61,7.2,14.69,14.82,2.79,2.79,20.98,1.07
+Q257R,257,Q,R,1422291,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy; Juvenile myelomonocytic leukemia,PTP,5.62,1.66,12.68,12.7,5.43,1.66,20.59,0.66
+E258D,258,E,D,44613,Conflicting classifications of pathogenicity,Conflicting,not specified; not provided; RASopathy,PTP,2.76,7.13,9.77,9.8,2.91,2.91,16.31,0.92
+E258K,258,E,K,982429,Conflicting classifications of pathogenicity,Conflicting,RASopathy; Cardiovascular phenotype; PTPN11-related disorder,PTP,2.76,7.13,9.77,9.8,2.91,2.91,16.31,0.92
+E258Q,258,E,Q,3222835,Uncertain significance,VUS,RASopathy; Cardiovascular phenotype,PTP,2.76,7.13,9.77,9.8,2.91,2.91,16.31,0.92
+C259Y,259,C,Y,2783072,Uncertain significance,VUS,RASopathy,PTP,3.48,9.18,8.62,8.77,5.31,5.31,20.76,0.99
+K260R,260,K,R,3613209,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,PTP,6.49,5.43,8.23,8.22,7.87,5.43,21.76,0.57
+L261F,261,L,F,40520,Pathogenic,Pathogenic_LP,RASopathy,PTP,4.4,8.01,6.6,6.42,9.47,6.6,17.14,0.83
+L261H,261,L,H,575203,Likely pathogenic,Pathogenic_LP,RASopathy,PTP,4.4,8.01,6.6,6.42,9.47,6.6,17.14,0.83
+L261I,261,L,I,4760144,Uncertain significance,VUS,RASopathy; PTPN11-related disorder,PTP,4.4,8.01,6.6,6.42,9.47,6.6,17.14,0.83
+L261P,261,L,P,5019908,Uncertain significance,VUS,Metachondromatosis; LEOPARD syndrome 1; Noonan syndrome 1,PTP,4.4,8.01,6.6,6.42,9.47,6.6,17.14,0.83
+L261R,261,L,R,280939,Uncertain significance,VUS,RASopathy,PTP,4.4,8.01,6.6,6.42,9.47,6.6,17.14,0.83
+L261V,261,L,V,4278277,Uncertain significance,VUS,Noonan syndrome 1,PTP,4.4,8.01,6.6,6.42,9.47,6.6,17.14,0.83
+L262F,262,L,F,2137441,Pathogenic/Likely pathogenic,Pathogenic_LP,RASopathy; not provided; Noonan syndrome 1,PTP,3.49,12.7,2.43,2.38,8.82,2.43,19.49,1.17
+L262R,262,L,R,40521,Pathogenic,Pathogenic_LP,PTPN11-related disorder; RASopathy,PTP,3.49,12.7,2.43,2.38,8.82,2.43,19.49,1.17
+L262V,262,L,V,4918662,Uncertain significance,VUS,not provided,PTP,3.49,12.7,2.43,2.38,8.82,2.43,19.49,1.17
+Y263C,263,Y,C,561753,Uncertain significance,VUS,Noonan syndrome 1; LEOPARD syndrome 1; Juvenile myelomonocytic leukemia,PTP,5.57,10.8,3.4,2.97,13.18,3.4,19.37,1.03
+Y263N,263,Y,N,3024292,Conflicting classifications of pathogenicity,Conflicting,Cardiovascular phenotype; Metachondromatosis; Juvenile myelomonocytic leukemia,PTP,5.57,10.8,3.4,2.97,13.18,3.4,19.37,1.03
+R265G,265,R,G,1333718,Conflicting classifications of pathogenicity; risk factor,Conflicting,Werner syndrome; Autosomal dominant PTPN11-related disorders; not provided,PTP,3.44,18.62,2.25,2.33,13.45,2.25,16.14,0.47
+R265L,265,R,L,561741,Likely pathogenic,Pathogenic_LP,Cardiovascular phenotype; Monogenic short statue; not provided,PTP,3.44,18.62,2.25,2.33,13.45,2.25,16.14,0.47
+R265Q,265,R,Q,40522,Pathogenic,Pathogenic_LP,RASopathy,PTP,3.44,18.62,2.25,2.33,13.45,2.25,16.14,0.47
+K266R,266,K,R,4147361,Uncertain significance,VUS,Cardiovascular phenotype,PTP,9.74,23.3,3.67,3.79,20.62,3.67,20.84,0.45
+E267Q,267,E,Q,4823261,Uncertain significance,VUS,not provided,PTP,12.47,25.47,7.45,7.3,23.11,7.45,20.01,0.19
+G268C,268,G,C,40523,Pathogenic/Likely pathogenic,Pathogenic_LP,Monogenic short statue; Autosomal dominant PTPN11-related disorders; PTPN11-related disorder,PTP,10.56,25.59,5.22,6.95,22.4,5.22,17.96,0.77
+G268S,268,G,S,44614,Pathogenic/Likely pathogenic,Pathogenic_LP,Paediatric disorders; PTPN11-related disorder; Cardiovascular phenotype,PTP,10.56,25.59,5.22,6.95,22.4,5.22,17.96,0.77
+Q269E,269,Q,E,3784964,Uncertain significance,VUS,Cardiovascular phenotype,PTP,6.47,23.4,2.26,2.34,18.01,2.26,19.64,0.91
+Q269K,269,Q,K,3940393,Uncertain significance,VUS,Cardiovascular phenotype,PTP,6.47,23.4,2.26,2.34,18.01,2.26,19.64,0.91
+Q269R,269,Q,R,198485,Uncertain significance,VUS,not provided,PTP,6.47,23.4,2.26,2.34,18.01,2.26,19.64,0.91
+R270K,270,R,K,4614776,Uncertain significance,VUS,Cardiovascular phenotype,PTP,10.76,29.01,5.66,7.5,24.72,5.66,21.89,1.03
+E272G,272,E,G,3784975,Uncertain significance,VUS,Cardiovascular phenotype,PTP,14.67,33.65,8.55,11.84,29.61,8.55,21.95,0.8
+N275T,275,N,T,40524,Conflicting classifications of pathogenicity,Conflicting,Cardiovascular phenotype; RASopathy; not specified,PTP,12.62,32.41,8.78,11.15,27.18,8.78,17.18,0.36
+K276R,276,K,R,372625,Uncertain significance,VUS,not provided; RASopathy; Cardiovascular phenotype,PTP,13.02,28.95,10.36,12.28,25.34,10.36,13.77,0.57
+Y279C,279,Y,C,13328,Pathogenic,Pathogenic_LP,RASopathy,PTP,3.43,25.08,7.01,7.2,18.38,7.01,8.0,1.16
+Y279S,279,Y,S,65666,Pathogenic/Likely pathogenic,Pathogenic_LP,Noonan syndrome 1; LEOPARD syndrome 1; RASopathy,PTP,3.43,25.08,7.01,7.2,18.38,7.01,8.0,1.16
+N281D,281,N,D,3376136,Likely pathogenic,Pathogenic_LP,not provided; Noonan syndrome 1,PTP,2.78,21.11,3.27,2.98,14.8,3.27,13.81,1.8
+I282M,282,I,M,40526,Pathogenic/Likely pathogenic,Pathogenic_LP,Multiple congenital anomalies/dysmorphic syndrome-intellectual disability; PTPN11-related disorder; Cardiovascular phenotype,PTP,3.5,20.38,5.02,5.15,14.59,5.02,9.06,0.84
+I282T,282,I,T,280259,Pathogenic,Pathogenic_LP,not provided,PTP,3.5,20.38,5.02,5.15,14.59,5.02,9.06,0.84
+I282V,282,I,V,40525,Pathogenic,Pathogenic_LP,Noonan syndrome and Noonan-related syndrome; Neurodevelopmental abnormality; PTPN11-related disorder,PTP,3.5,20.38,5.02,5.15,14.59,5.02,9.06,0.84
+L283Q,283,L,Q,3149062,Uncertain significance,VUS,Cardiovascular phenotype,PTP,5.68,19.18,3.6,4.0,16.44,3.6,12.47,0.42
+L283R,283,L,R,3940404,Uncertain significance,VUS,Cardiovascular phenotype,PTP,5.68,19.18,3.6,4.0,16.44,3.6,12.47,0.42
+L283V,283,L,V,3365240,Conflicting classifications of pathogenicity,Conflicting,not provided; not specified,PTP,5.68,19.18,3.6,4.0,16.44,3.6,12.47,0.42
+P284L,284,P,L,4380063,,Other,,PTP,7.94,19.78,7.46,7.47,18.59,7.46,13.36,0.29
+F285C,285,F,C,40533,Pathogenic/Likely pathogenic,Pathogenic_LP,PTPN11-related disorder; not provided; RASopathy,PTP,4.17,13.59,7.14,6.89,13.19,7.14,15.1,0.55
+F285I,285,F,I,636408,Likely pathogenic,Pathogenic_LP,not provided,PTP,4.17,13.59,7.14,6.89,13.19,7.14,15.1,0.55
+F285L,285,F,L,1201246,Pathogenic,Pathogenic_LP,not provided,PTP,4.17,13.59,7.14,6.89,13.19,7.14,15.1,0.55
+F285S,285,F,S,13335,Pathogenic,Pathogenic_LP,Autosomal dominant PTPN11-related disorders; Noonan syndrome and Noonan-related syndrome; PTPN11-related disorder,PTP,4.17,13.59,7.14,6.89,13.19,7.14,15.1,0.55
+F285V,285,F,V,40527,Conflicting classifications of pathogenicity,Conflicting,PTPN11-related disorder; Noonan syndrome 1; LEOPARD syndrome 1,PTP,4.17,13.59,7.14,6.89,13.19,7.14,15.1,0.55
+F285Y,285,F,Y,181499,Conflicting classifications of pathogenicity,Conflicting,Cardiovascular phenotype; not provided; RASopathy,PTP,4.17,13.59,7.14,6.89,13.19,7.14,15.1,0.55
+D286E,286,D,E,44616,Uncertain significance,VUS,not specified,PTP,9.67,20.02,6.14,6.32,19.93,6.14,18.53,0.6
+D286G,286,D,G,5002350,Uncertain significance,VUS,PTPN11-related disorder,PTP,9.67,20.02,6.14,6.32,19.93,6.14,18.53,0.6
+H287P,287,H,P,1327572,Uncertain significance,VUS,Noonan syndrome; RASopathy; not provided,PTP,9.82,14.56,9.36,8.91,17.97,9.36,19.09,0.7
+T288A,288,T,A,1301345,Uncertain significance,VUS,not specified,PTP,10.66,16.02,12.02,11.97,19.65,12.02,15.9,0.33
+R289G,289,R,G,1194782,Conflicting classifications of pathogenicity,Conflicting,not provided; LEOPARD syndrome 1; Juvenile myelomonocytic leukemia,PTP,12.73,20.5,11.29,11.19,22.55,11.29,16.51,0.34
+R289S,289,R,S,4693888,Likely pathogenic,Pathogenic_LP,RASopathy,PTP,12.73,20.5,11.29,11.19,22.55,11.29,16.51,0.34
+V290I,290,V,I,496185,Uncertain significance,VUS,Cardiovascular phenotype; not provided,PTP,15.06,23.09,14.99,14.96,24.94,14.99,14.85,0.32
+V290L,290,V,L,2503324,Uncertain significance,VUS,not provided,PTP,15.06,23.09,14.99,14.96,24.94,14.99,14.85,0.32
+L292V,292,L,V,3940424,Uncertain significance,VUS,Cardiovascular phenotype,PTP,20.43,29.32,18.63,18.6,30.8,18.63,18.61,0.55
+H293Q,293,H,Q,280250,Conflicting classifications of pathogenicity,Conflicting,RASopathy; Noonan syndrome and Noonan-related syndrome; not provided,PTP,23.9,32.19,21.8,21.69,34.23,21.8,23.63,1.16
+H293Y,293,H,Y,2196941,Uncertain significance,VUS,RASopathy; Cardiovascular phenotype,PTP,23.9,32.19,21.8,21.69,34.23,21.8,23.63,1.16
+D294G,294,D,G,3574268,Uncertain significance,VUS,Juvenile myelomonocytic leukemia; Metachondromatosis; Noonan syndrome 1,PTP,24.84,33.2,23.14,23.74,35.31,23.14,22.65,3.01
+D294N,294,D,N,1764755,Uncertain significance,VUS,RASopathy; Cardiovascular phenotype; not specified,PTP,24.84,33.2,23.14,23.74,35.31,23.14,22.65,3.01
+D294Y,294,D,Y,2902551,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,PTP,24.84,33.2,23.14,23.74,35.31,23.14,22.65,3.01
+I305L,305,I,L,4147355,Uncertain significance,VUS,Cardiovascular phenotype,PTP,13.86,25.63,13.45,13.82,24.69,13.45,13.98,0.17
+I305V,305,I,V,181504,Uncertain significance,VUS,not provided,PTP,13.86,25.63,13.45,13.82,24.69,13.45,13.98,0.17
+N306D,306,N,D,3940442,Uncertain significance,VUS,Cardiovascular phenotype,PTP,9.16,22.79,9.27,9.59,20.43,9.27,10.24,0.32
+N306H,306,N,H,3940403,Uncertain significance,VUS,Cardiovascular phenotype,PTP,9.16,22.79,9.27,9.59,20.43,9.27,10.24,0.32
+N308D,308,N,D,13326,Pathogenic,Pathogenic_LP,Noonan syndrome,PTP,9.38,18.5,11.67,11.69,19.09,11.67,11.91,0.33
+N308S,308,N,S,13327,Pathogenic,Pathogenic_LP,PTPN11-related disorder; Autosomal dominant PTPN11-related disorders; Noonan syndrome and Noonan-related syndrome,PTP,9.38,18.5,11.67,11.69,19.09,11.67,11.91,0.33
+N308T,308,N,T,40535,Pathogenic/Likely pathogenic,Pathogenic_LP,Noonan syndrome and Noonan-related syndrome; not provided; LEOPARD syndrome 1,PTP,9.38,18.5,11.67,11.69,19.09,11.67,11.91,0.33
+I309V,309,I,V,40536,Benign,Benign_LB,RASopathy,PTP,13.98,16.88,16.42,16.44,21.78,16.42,14.31,0.33
+M311L,311,M,L,3784965,Uncertain significance,VUS,Cardiovascular phenotype,PTP,16.46,13.19,19.87,19.48,22.51,13.19,16.38,0.46
+M311T,311,M,T,795699,Likely benign,Benign_LB,not specified; RASopathy,PTP,16.46,13.19,19.87,19.48,22.51,13.19,16.38,0.46
+M311V,311,M,V,372668,Uncertain significance,VUS,Cardiovascular phenotype; Noonan syndrome 1; Juvenile myelomonocytic leukemia,PTP,16.46,13.19,19.87,19.48,22.51,13.19,16.38,0.46
+P312A,312,P,A,4147369,Uncertain significance,VUS,Cardiovascular phenotype,PTP,18.67,12.84,22.29,21.9,23.26,12.84,18.18,0.65
+P312T,312,P,T,2453880,Uncertain significance,VUS,Cardiovascular phenotype,PTP,18.67,12.84,22.29,21.9,23.26,12.84,18.18,0.65
+E313K,313,E,K,4862768,Uncertain significance,VUS,Cardiovascular phenotype,PTP,18.86,9.37,20.12,19.48,21.93,9.37,20.57,
+K324N,324,K,N,2012414,Uncertain significance,VUS,RASopathy,PTP,24.81,18.97,27.77,27.35,29.61,18.97,21.59,
+K324Q,324,K,Q,4706972,Uncertain significance,VUS,RASopathy; Cardiovascular phenotype,PTP,24.81,18.97,27.77,27.35,29.61,18.97,21.59,
+K324R,324,K,R,928985,Uncertain significance,VUS,RASopathy; Cardiovascular phenotype; not specified,PTP,24.81,18.97,27.77,27.35,29.61,18.97,21.59,
+K325Q,325,K,Q,4862769,Uncertain significance,VUS,Cardiovascular phenotype,PTP,20.64,18.4,25.92,25.64,26.82,18.4,17.07,0.35
+S326G,326,S,G,4147368,Uncertain significance,VUS,Cardiovascular phenotype,PTP,19.67,19.4,23.68,23.7,26.29,19.4,15.66,0.39
+S326N,326,S,N,4781104,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,PTP,19.67,19.4,23.68,23.7,26.29,19.4,15.66,0.39
+S326R,326,S,R,4862772,Uncertain significance,VUS,Cardiovascular phenotype,PTP,19.67,19.4,23.68,23.7,26.29,19.4,15.66,0.39
+I328T,328,I,T,1446271,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy; Juvenile myelomonocytic leukemia,PTP,14.4,21.09,19.07,19.36,23.4,19.07,9.93,0.16
+I328V,328,I,V,4825457,Uncertain significance,VUS,Cardiovascular phenotype,PTP,14.4,21.09,19.07,19.36,23.4,19.07,9.93,0.16
+A329V,329,A,V,3940417,Uncertain significance,VUS,Cardiovascular phenotype,PTP,11.37,18.99,15.34,15.6,19.9,15.34,8.17,0.32
+T330A,330,T,A,5027614,Uncertain significance,VUS,Cardiovascular phenotype,PTP,9.63,22.25,15.44,15.69,21.12,15.44,5.65,0.38
+C333S,333,C,S,181501,Uncertain significance,VUS,not provided; RASopathy,PTP,12.27,29.75,18.24,18.61,26.0,18.24,9.76,0.32
+L334M,334,L,M,3427711,Uncertain significance,VUS,RASopathy; Cardiovascular phenotype,PTP,11.2,31.21,13.5,14.65,26.28,13.5,12.69,0.49
+Q335P,335,Q,P,280410,Uncertain significance,VUS,not provided; Cardiovascular phenotype; RASopathy,PTP,15.46,35.47,18.85,20.19,30.61,18.85,15.87,0.46
+T337M,337,T,M,4689825,Uncertain significance,VUS,not provided,PTP,14.98,31.93,14.97,16.46,28.61,14.97,13.95,0.39
+V338L,338,V,L,4614783,Uncertain significance,VUS,Cardiovascular phenotype,PTP,18.16,34.73,19.81,21.24,31.92,19.81,16.23,0.37
+D340E,340,D,E,4614782,Uncertain significance,VUS,Cardiovascular phenotype,PTP,19.83,31.98,16.75,18.59,31.63,16.75,17.13,0.28
+D340V,340,D,V,4841340,Uncertain significance,VUS,Cardiovascular phenotype,PTP,19.83,31.98,16.75,18.59,31.63,16.75,17.13,0.28
+D340Y,340,D,Y,1408698,Uncertain significance,VUS,RASopathy,PTP,19.83,31.98,16.75,18.59,31.63,16.75,17.13,0.28
+R343Q,343,R,Q,181766,Benign,Benign_LB,RASopathy,PTP,23.25,32.55,19.76,21.64,34.28,19.76,19.41,0.14
+R343W,343,R,W,520295,Uncertain significance,VUS,PTPN11-related disorder; Cardiovascular phenotype; RASopathy,PTP,23.25,32.55,19.76,21.64,34.28,19.76,19.41,0.14
+M344I,344,M,I,1188270,Uncertain significance,VUS,not provided; Cardiovascular phenotype; RASopathy,PTP,17.1,26.57,19.26,19.6,27.94,19.26,13.09,0.06
+V345M,345,V,M,4614770,Uncertain significance,VUS,Cardiovascular phenotype,PTP,20.69,30.5,23.95,24.29,31.86,23.95,15.78,0.24
+Q347H,347,Q,H,4862757,Uncertain significance,VUS,Cardiovascular phenotype,PTP,22.35,29.05,21.59,21.51,32.2,21.59,20.91,0.24
+Q347K,347,Q,K,1415481,Uncertain significance,VUS,RASopathy,PTP,22.35,29.05,21.59,21.51,32.2,21.59,20.91,0.24
+Q347R,347,Q,R,978849,Uncertain significance,VUS,Intellectual disability,PTP,22.35,29.05,21.59,21.51,32.2,21.59,20.91,0.24
+E348G,348,E,G,4803091,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,PTP,21.25,25.82,21.96,21.91,30.69,21.96,18.07,0.19
+E348V,348,E,V,1505187,Uncertain significance,VUS,RASopathy; Cardiovascular phenotype,PTP,21.25,25.82,21.96,21.91,30.69,21.96,18.07,0.19
+N349D,349,N,D,3149061,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy; not provided,PTP,25.53,30.07,27.43,27.4,34.89,27.43,20.57,0.12
+S350A,350,S,A,40540,Conflicting classifications of pathogenicity,Conflicting,Noonan syndrome 1; LEOPARD syndrome 1; Juvenile myelomonocytic leukemia,PTP,21.57,27.26,25.37,25.6,31.07,25.37,16.72,0.17
+S350C,350,S,C,3940430,Uncertain significance,VUS,Cardiovascular phenotype,PTP,21.57,27.26,25.37,25.6,31.07,25.37,16.72,0.17
+S350Y,350,S,Y,1347267,Uncertain significance,VUS,RASopathy,PTP,21.57,27.26,25.37,25.6,31.07,25.37,16.72,0.17
+R351L,351,R,L,4879220,Uncertain significance,VUS,Noonan syndrome 1; LEOPARD syndrome 1,PTP,23.28,29.8,29.43,29.72,33.71,29.43,18.37,0.3
+R351Q,351,R,Q,40541,Benign,Benign_LB,RASopathy,PTP,23.28,29.8,29.43,29.72,33.71,29.43,18.37,0.3
+V352L,352,V,L,3427712,Uncertain significance,VUS,Cardiovascular phenotype,PTP,19.43,27.53,26.73,27.0,29.89,26.73,14.41,0.08
+V352M,352,V,M,4862778,Uncertain significance,VUS,Cardiovascular phenotype,PTP,19.43,27.53,26.73,27.0,29.89,26.73,14.41,0.08
+I353L,353,I,L,574008,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,PTP,16.4,27.99,24.95,25.21,28.4,24.95,11.7,0.1
+V354A,354,V,A,4853900,Uncertain significance,VUS,Noonan syndrome 1,PTP,12.59,25.19,23.15,23.35,24.57,23.15,7.97,0.21
+T357M,357,T,M,3574269,Uncertain significance,VUS,Juvenile myelomonocytic leukemia; Metachondromatosis; Noonan syndrome 1,PTP,6.52,26.92,21.36,21.51,21.96,21.36,5.99,0.23
+V360M,360,V,M,1715947,Uncertain significance,VUS,RASopathy,PTP,9.38,32.24,24.25,24.35,25.41,24.25,12.22,0.68
+R362K,362,R,K,1351600,Uncertain significance,VUS,RASopathy,PTP,3.16,25.29,19.83,19.78,17.09,17.09,10.14,0.88
+K364R,364,K,R,1009214,Uncertain significance,VUS,RASopathy,PTP,3.72,28.02,18.91,18.87,19.1,18.91,12.26,0.95
+S365R,365,S,R,2579162,Uncertain significance,VUS,Noonan syndrome 1,PTP,6.68,30.7,18.56,18.66,23.19,18.56,10.67,0.58
+V368I,368,V,I,3940397,Uncertain significance,VUS,Cardiovascular phenotype,PTP,12.98,33.32,21.09,21.66,28.04,21.09,11.91,0.14
+D373N,373,D,N,2712011,Uncertain significance,VUS,not provided; Cardiovascular phenotype; RASopathy,PTP,23.4,43.04,33.83,34.3,39.05,33.83,22.0,0.16
+E374G,374,E,G,2794174,Uncertain significance,VUS,RASopathy,PTP,25.9,44.01,36.67,36.92,40.95,36.67,23.61,0.18
+Y375C,375,Y,C,40544,Uncertain significance,VUS,Cardiovascular phenotype; Juvenile myelomonocytic leukemia; Metachondromatosis,PTP,28.9,45.56,38.99,39.26,43.55,38.99,26.09,0.53
+A376S,376,A,S,4147388,Uncertain significance,VUS,Cardiovascular phenotype,PTP,28.64,44.93,36.61,37.31,43.41,36.61,25.79,0.44
+A376T,376,A,T,2136519,Uncertain significance,VUS,RASopathy,PTP,28.64,44.93,36.61,37.31,43.41,36.61,25.79,0.44
+L377V,377,L,V,1315491,Uncertain significance,VUS,not provided; RASopathy; Cardiovascular phenotype,PTP,29.56,45.58,34.91,36.15,43.86,34.91,26.37,0.71
+Y380C,380,Y,C,5027619,Uncertain significance,VUS,Cardiovascular phenotype,PTP,23.02,39.37,26.28,27.85,37.12,26.28,20.09,0.19
+V382F,382,V,F,4803092,Uncertain significance,VUS,RASopathy; Cardiovascular phenotype,PTP,28.79,40.13,27.35,29.22,40.99,27.35,25.82,0.37
+V382I,382,V,I,597106,Uncertain significance,VUS,not provided; Cardiovascular phenotype; RASopathy,PTP,28.79,40.13,27.35,29.22,40.99,27.35,25.82,0.37
+M383T,383,M,T,1474733,Uncertain significance,VUS,not provided; RASopathy; Cardiovascular phenotype,PTP,26.89,37.5,27.26,28.64,38.68,27.26,22.72,0.24
+R384C,384,R,C,2062721,Uncertain significance,VUS,RASopathy; not specified,PTP,28.75,40.84,30.98,32.35,41.51,30.98,24.46,0.43
+R384H,384,R,H,4918665,Uncertain significance,VUS,not provided,PTP,28.75,40.84,30.98,32.35,41.51,30.98,24.46,0.43
+R384L,384,R,L,4825454,Uncertain significance,VUS,Cardiovascular phenotype,PTP,28.75,40.84,30.98,32.35,41.51,30.98,24.46,0.43
+V385I,385,V,I,3784952,Uncertain significance,VUS,Cardiovascular phenotype,PTP,25.12,38.6,29.96,30.67,38.27,29.96,21.04,0.35
+V388A,388,V,A,3682957,Uncertain significance,VUS,RASopathy,PTP,28.2,42.45,37.57,37.86,42.05,37.57,24.64,0.38
+V388I,388,V,I,372618,Uncertain significance,VUS,Cardiovascular phenotype; not specified; RASopathy,PTP,28.2,42.45,37.57,37.86,42.05,37.57,24.64,0.38
+K389Q,389,K,Q,2689841,Uncertain significance,VUS,not provided,PTP,25.84,40.29,37.35,37.6,39.32,37.35,22.68,0.24
+K389R,389,K,R,1487966,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy; not provided,PTP,25.84,40.29,37.35,37.6,39.32,37.35,22.68,0.24
+S391G,391,S,G,1439119,Uncertain significance,VUS,RASopathy,PTP,22.68,37.45,36.82,37.01,35.39,35.39,20.48,0.23
+S391N,391,S,N,2844627,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,PTP,22.68,37.45,36.82,37.01,35.39,35.39,20.48,0.23
+S391R,391,S,R,4813549,Uncertain significance,VUS,Noonan syndrome 1,PTP,22.68,37.45,36.82,37.01,35.39,35.39,20.48,0.23
+A392S,392,A,S,4803093,Uncertain significance,VUS,RASopathy,PTP,23.17,37.62,38.22,38.39,35.28,35.28,21.57,0.55
+A392T,392,A,T,224093,Conflicting classifications of pathogenicity,Conflicting,Cardiovascular phenotype; not provided; RASopathy,PTP,23.17,37.62,38.22,38.39,35.28,35.28,21.57,0.55
+A393T,393,A,T,1993564,Uncertain significance,VUS,RASopathy,PTP,21.15,34.64,37.35,37.48,32.55,32.55,20.22,0.33
+H394R,394,H,R,452459,Uncertain significance,VUS,Cardiovascular phenotype; not provided,PTP,18.99,32.95,35.99,36.09,29.71,29.71,18.79,0.29
+H394Y,394,H,Y,4862749,Uncertain significance,VUS,Cardiovascular phenotype,PTP,18.99,32.95,35.99,36.09,29.71,29.71,18.79,0.29
+D395Y,395,D,Y,2095925,Uncertain significance,VUS,not provided; RASopathy,PTP,15.51,28.94,31.97,32.08,25.87,25.87,14.7,0.14
+Y396C,396,Y,C,2692574,Likely pathogenic,Pathogenic_LP,Noonan syndrome 1,PTP,17.06,30.79,32.23,32.37,28.75,28.75,15.12,0.22
+Y396H,396,Y,H,2095926,Uncertain significance,VUS,not provided; RASopathy,PTP,17.06,30.79,32.23,32.37,28.75,28.75,15.12,0.22
+T397A,397,T,A,2575568,Uncertain significance,VUS,not provided,PTP,18.17,33.31,32.07,32.26,30.83,30.83,15.84,0.33
+T397M,397,T,M,279919,Uncertain significance,VUS,PTPN11-related disorder; Cardiovascular phenotype; not specified,PTP,18.17,33.31,32.07,32.26,30.83,30.83,15.84,0.33
+E400K,400,E,K,2042470,Uncertain significance,VUS,not provided; RASopathy,PTP,24.58,38.0,35.29,35.55,37.86,35.29,20.98,0.25
+E400Q,400,E,Q,4803094,Uncertain significance,VUS,RASopathy,PTP,24.58,38.0,35.29,35.55,37.86,35.29,20.98,0.25
+K402E,402,K,E,1809852,Uncertain significance,VUS,not provided,PTP,27.68,39.65,34.31,34.76,40.61,34.31,23.41,0.35
+K402T,402,K,T,1805416,Uncertain significance,VUS,not provided; Noonan syndrome 1; RASopathy,PTP,27.68,39.65,34.31,34.76,40.61,34.31,23.41,0.35
+K405E,405,K,E,3222831,Uncertain significance,VUS,RASopathy; Cardiovascular phenotype,PTP,32.06,40.15,29.94,31.12,42.71,29.94,27.32,0.45
+V406I,406,V,I,648804,Uncertain significance,VUS,RASopathy,PTP,33.18,43.59,32.97,34.71,45.14,32.97,28.99,0.73
+Q408R,408,Q,R,1448513,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy; Noonan syndrome 1,PTP,35.17,43.29,33.99,35.42,46.21,33.99,30.86,1.1
+G409A,409,G,A,44596,Conflicting classifications of pathogenicity,Conflicting,Cardiovascular phenotype; Neurofibroma; Noonan syndrome and Noonan-related syndrome,PTP,37.71,46.38,38.8,40.29,49.4,38.8,32.99,1.04
+G409W,409,G,W,4380067,,Other,,PTP,37.71,46.38,38.8,40.29,49.4,38.8,32.99,1.04
+N410H,410,N,H,3427715,Uncertain significance,VUS,RASopathy; Cardiovascular phenotype,PTP,36.51,42.82,38.9,39.45,47.25,38.9,31.5,0.77
+T411K,411,T,K,3637665,Uncertain significance,VUS,RASopathy,PTP,32.21,39.84,34.99,35.71,43.26,34.99,27.25,0.63
+T411M,411,T,M,13341,Uncertain significance,VUS,RASopathy,PTP,32.21,39.84,34.99,35.71,43.26,34.99,27.25,0.63
+E412G,412,E,G,1517313,Uncertain significance,VUS,not specified; RASopathy,PTP,32.51,40.31,37.11,37.45,43.84,37.11,27.64,0.76
+T414M,414,T,M,2435284,Uncertain significance,VUS,RASopathy; not provided; Cardiovascular phenotype,PTP,26.87,34.87,33.76,34.06,38.08,33.76,22.09,0.29
+V415F,415,V,F,3784976,Uncertain significance,VUS,Cardiovascular phenotype,PTP,22.45,32.88,29.58,29.88,34.35,29.58,17.71,0.23
+R421Q,421,R,Q,496181,Uncertain significance,VUS,not provided; Cardiovascular phenotype,PTP,12.45,29.39,29.54,29.65,24.99,24.99,12.42,0.46
+R421W,421,R,W,449117,Uncertain significance,VUS,Cardiovascular phenotype; LEOPARD syndrome 1; Noonan syndrome 1,PTP,12.45,29.39,29.54,29.65,24.99,24.99,12.42,0.46
+P424L,424,P,L,807476,Likely pathogenic,Pathogenic_LP,Noonan syndrome 1,PTP,6.7,23.94,25.33,25.31,17.76,17.76,10.7,0.36
+D425G,425,D,G,4755435,Likely pathogenic,Pathogenic_LP,Noonan syndrome 1,PTP,4.62,24.84,23.35,23.3,16.96,16.96,11.01,0.48
+D425N,425,D,N,4918669,Uncertain significance,VUS,not provided,PTP,4.62,24.84,23.35,23.3,16.96,16.96,11.01,0.48
+H426N,426,H,N,3892216,Uncertain significance,VUS,Juvenile myelomonocytic leukemia; Metachondromatosis; Noonan syndrome 1,PTP,3.43,22.74,23.78,23.66,14.91,14.91,12.54,0.67
+H426P,426,H,P,180175,Uncertain significance,VUS,Noonan syndrome,PTP,3.43,22.74,23.78,23.66,14.91,14.91,12.54,0.67
+V428L,428,V,L,852241,Pathogenic/Likely pathogenic,Pathogenic_LP,LEOPARD syndrome 1; Metachondromatosis; Juvenile myelomonocytic leukemia,PTP,6.33,17.67,24.88,24.83,12.64,12.64,11.45,0.24
+V428M,428,V,M,40545,Conflicting classifications of pathogenicity,Conflicting,PTPN11-related disorder; Cardiovascular phenotype; not specified,PTP,6.33,17.67,24.88,24.83,12.64,12.64,11.45,0.24
+S430R,430,S,R,1419337,Uncertain significance,VUS,Cardiovascular phenotype; not provided; RASopathy,PTP,12.34,21.95,31.92,31.87,18.24,18.24,16.96,0.92
+S430T,430,S,T,3940431,Uncertain significance,VUS,Cardiovascular phenotype,PTP,12.34,21.95,31.92,31.87,18.24,18.24,16.96,0.92
+P432A,432,P,A,2828652,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,PTP,15.83,20.25,32.48,32.48,19.61,19.61,17.07,0.25
+G434A,434,G,A,3940398,Uncertain significance,VUS,not provided; Cardiovascular phenotype,PTP,17.09,25.54,33.17,33.24,24.24,24.24,16.3,0.46
+G434R,434,G,R,4803095,Uncertain significance,VUS,RASopathy,PTP,17.09,25.54,33.17,33.24,24.24,24.24,16.3,0.46
+V435L,435,V,L,1717036,Uncertain significance,VUS,RASopathy; Cardiovascular phenotype,PTP,13.18,21.33,28.96,29.02,20.48,20.48,12.74,0.28
+V435M,435,V,M,1337641,Uncertain significance,VUS,Cardiovascular phenotype; not specified; Noonan syndrome 1,PTP,13.18,21.33,28.96,29.02,20.48,20.48,12.74,0.28
+F438Y,438,F,Y,5027634,Uncertain significance,VUS,Cardiovascular phenotype,PTP,14.67,25.47,28.4,28.54,24.9,24.9,11.72,0.24
+E440D,440,E,D,1769904,Uncertain significance,VUS,Cardiovascular phenotype,PTP,20.46,24.67,33.61,33.74,27.67,24.67,17.94,0.36
+H443Y,443,H,Y,289057,Uncertain significance,VUS,Juvenile myelomonocytic leukemia; Noonan syndrome 1; Metachondromatosis,PTP,21.62,23.42,32.66,32.84,29.6,23.42,18.0,0.37
+H444R,444,H,R,1714959,Uncertain significance,VUS,not provided; RASopathy; Cardiovascular phenotype,PTP,24.48,27.72,35.31,35.49,32.32,27.72,20.85,0.38
+H444Y,444,H,Y,3774010,Uncertain significance,VUS,not provided,PTP,24.48,27.72,35.31,35.49,32.32,27.72,20.85,0.38
+S448N,448,S,N,2728727,Uncertain significance,VUS,RASopathy; Cardiovascular phenotype; not provided,PTP,28.8,30.89,37.32,37.52,37.11,30.89,24.43,0.35
+I449V,449,I,V,1439767,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,PTP,27.1,30.53,34.84,35.11,37.1,30.53,22.38,0.4
+M450L,450,M,L,2978198,Uncertain significance,VUS,RASopathy; Cardiovascular phenotype,PTP,31.09,30.53,34.86,34.85,38.57,30.53,26.32,1.2
+M450T,450,M,T,1396939,Uncertain significance,VUS,Hereditary cancer-predisposing syndrome; RASopathy; Cardiovascular phenotype,PTP,31.09,30.53,34.86,34.85,38.57,30.53,26.32,1.2
+M450V,450,M,V,1517126,Conflicting classifications of pathogenicity,Conflicting,RASopathy; not provided; Cardiovascular phenotype,PTP,31.09,30.53,34.86,34.85,38.57,30.53,26.32,1.2
+D451G,451,D,G,5027648,Uncertain significance,VUS,Cardiovascular phenotype,PTP,29.04,29.64,31.9,31.89,36.87,29.64,24.12,1.32
+G453E,453,G,E,2164759,Uncertain significance,VUS,RASopathy; Cardiovascular phenotype,PTP,23.67,25.72,27.34,27.35,31.64,25.72,18.73,0.48
+G453W,453,G,W,3365744,Uncertain significance,VUS,not provided; RASopathy,PTP,23.67,25.72,27.34,27.35,31.64,25.72,18.73,0.48
+P454L,454,P,L,591599,Uncertain significance,VUS,not provided; RASopathy; LEOPARD syndrome 1,PTP,20.39,23.15,23.81,23.82,28.47,23.15,15.87,0.37
+V455I,455,V,I,4147350,Uncertain significance,VUS,Cardiovascular phenotype,PTP,17.28,22.56,23.34,23.58,25.85,22.56,12.33,0.11
+V456M,456,V,M,44597,Uncertain significance,VUS,Juvenile myelomonocytic leukemia; Metachondromatosis; Noonan syndrome 1,PTP,15.54,24.31,21.64,21.91,25.6,21.64,10.32,0.13
+V457M,457,V,M,4918672,Likely pathogenic,Pathogenic_LP,PTPN11-related disorder,PTP,11.85,21.71,19.1,19.31,21.73,19.1,6.79,0.27
+H458Q,458,H,Q,4278637,Pathogenic,Pathogenic_LP,not provided,PTP,9.13,24.0,19.07,19.29,21.58,19.07,4.21,0.21
+A461G,461,A,G,55798,Conflicting classifications of pathogenicity,Conflicting,not specified; not provided; LEOPARD syndrome 1,PTP,3.84,21.42,11.99,12.08,16.28,11.99,4.38,0.25
+A461S,461,A,S,40546,Pathogenic,Pathogenic_LP,PTPN11-related disorder; not provided; RASopathy,PTP,3.84,21.42,11.99,12.08,16.28,11.99,4.38,0.25
+A461T,461,A,T,13342,Pathogenic,Pathogenic_LP,RASopathy,PTP,3.84,21.42,11.99,12.08,16.28,11.99,4.38,0.25
+A461V,461,A,V,1440650,Uncertain significance,VUS,RASopathy,PTP,3.84,21.42,11.99,12.08,16.28,11.99,4.38,0.25
+G462V,462,G,V,934741,Uncertain significance,VUS,RASopathy,PTP,5.57,19.06,14.19,14.34,16.81,14.19,3.41,0.46
+I463N,463,I,N,5027635,Uncertain significance,VUS,Cardiovascular phenotype,PTP,3.3,16.12,11.15,11.16,12.52,11.15,3.95,0.29
+I463V,463,I,V,3010796,Uncertain significance,VUS,RASopathy; not provided; Cardiovascular phenotype,PTP,3.3,16.12,11.15,11.16,12.52,11.15,3.95,0.29
+G464A,464,G,A,13343,Pathogenic,Pathogenic_LP,RASopathy,PTP,3.21,16.41,15.61,15.64,12.98,12.98,4.29,0.26
+R465W,465,R,W,3342591,Likely pathogenic,Pathogenic_LP,not provided,PTP,3.96,18.57,18.65,18.69,14.93,14.93,3.95,0.24
+G467V,467,G,V,3637666,Uncertain significance,VUS,RASopathy,PTP,7.6,15.02,18.45,18.53,15.27,15.02,5.92,0.24
+T468A,468,T,A,993459,Conflicting classifications of pathogenicity,Conflicting,not provided,PTP,6.32,15.25,20.42,20.46,13.26,13.26,7.67,0.2
+T468M,468,T,M,13331,Pathogenic,Pathogenic_LP,Noonan syndrome with multiple lentigines,PTP,6.32,15.25,20.42,20.46,13.26,13.26,7.67,0.2
+T468P,468,T,P,40547,Pathogenic,Pathogenic_LP,Noonan syndrome and Noonan-related syndrome; Cardiovascular phenotype; RASopathy,PTP,6.32,15.25,20.42,20.46,13.26,13.26,7.67,0.2
+T468S,468,T,S,981534,Likely benign,Benign_LB,Noonan syndrome,PTP,6.32,15.25,20.42,20.46,13.26,13.26,7.67,0.2
+I470T,470,I,T,982417,Likely pathogenic,Pathogenic_LP,Noonan syndrome 1,PTP,11.6,15.51,20.17,20.33,19.09,15.51,9.12,0.22
+I470V,470,I,V,1402628,Uncertain significance,VUS,RASopathy,PTP,11.6,15.51,20.17,20.33,19.09,15.51,9.12,0.22
+V471L,471,V,L,2637137,Uncertain significance,VUS,PTPN11-related disorder; Cardiovascular phenotype,PTP,11.92,11.86,21.8,21.71,15.5,11.86,11.54,0.08
+I472M,472,I,M,3940414,Uncertain significance,VUS,Cardiovascular phenotype,PTP,12.35,15.22,25.59,25.65,17.36,15.22,12.73,0.09
+I472T,472,I,T,4147386,Uncertain significance,VUS,Cardiovascular phenotype,PTP,12.35,15.22,25.59,25.65,17.36,15.22,12.73,0.09
+I474V,474,I,V,3242355,Likely benign,Benign_LB,Noonan syndrome 1,PTP,16.57,12.86,23.1,22.75,20.63,12.86,15.0,0.23
+I476T,476,I,T,4803096,Uncertain significance,VUS,RASopathy,PTP,18.78,16.24,30.71,30.4,22.75,16.24,18.04,0.47
+I476V,476,I,V,943450,Uncertain significance,VUS,RASopathy,PTP,18.78,16.24,30.71,30.4,22.75,16.24,18.04,0.47
+D477N,477,D,N,4862761,Uncertain significance,VUS,Cardiovascular phenotype,PTP,21.27,17.72,30.88,30.48,25.24,17.72,19.89,0.5
+I478V,478,I,V,1955628,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,PTP,22.23,12.49,28.71,28.41,23.58,12.49,21.8,0.72
+I479T,479,I,T,450749,Uncertain significance,VUS,not provided,PTP,22.43,16.41,33.64,33.33,23.44,16.41,22.59,0.63
+R480G,480,R,G,4803097,Uncertain significance,VUS,RASopathy,PTP,22.38,20.01,33.55,33.53,27.92,20.01,20.16,0.53
+K482Q,482,K,Q,2430616,Uncertain significance,VUS,Cardiovascular phenotype; not provided; RASopathy,PTP,28.79,18.08,34.73,34.38,30.07,18.08,27.66,1.59
+K482R,482,K,R,3784951,Uncertain significance,VUS,Cardiovascular phenotype,PTP,28.79,18.08,34.73,34.38,30.07,18.08,27.66,1.59
+V484I,484,V,I,1485834,Uncertain significance,VUS,RASopathy,PTP,29.12,18.61,38.91,38.67,27.67,18.61,29.34,1.52
+D485G,485,D,G,1506056,Uncertain significance,VUS,RASopathy,PTP,30.51,18.03,38.11,37.89,28.97,18.03,30.8,0.92
+D485Y,485,D,Y,2795502,Uncertain significance,VUS,RASopathy,PTP,30.51,18.03,38.11,37.89,28.97,18.03,30.8,0.92
+D487G,487,D,G,181502,Uncertain significance,VUS,not provided,PTP,24.71,11.44,31.0,30.79,23.25,11.44,25.68,1.22
+D487N,487,D,N,1677944,Uncertain significance,VUS,not provided,PTP,24.71,11.44,31.0,30.79,23.25,11.44,25.68,1.22
+I488L,488,I,L,4147387,Uncertain significance,VUS,Cardiovascular phenotype,PTP,21.69,8.59,29.1,28.89,19.44,8.59,22.95,0.96
+I488M,488,I,M,2086316,Uncertain significance,VUS,RASopathy,PTP,21.69,8.59,29.1,28.89,19.44,8.59,22.95,0.96
+V490I,490,V,I,561751,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy; not provided,PTP,14.69,6.49,22.98,22.8,13.21,6.49,17.62,0.41
+P491A,491,P,A,181503,Pathogenic/Likely pathogenic,Pathogenic_LP,PTPN11-related disorder; Astrocytic tumor; Noonan syndrome and Noonan-related syndrome,PTP,12.97,3.41,20.39,20.24,11.85,3.41,18.74,0.4
+P491H,491,P,H,40551,Pathogenic/Likely pathogenic,Pathogenic_LP,Cardiovascular phenotype; Monogenic short statue; PTPN11-related disorder,PTP,12.97,3.41,20.39,20.24,11.85,3.41,18.74,0.4
+P491L,491,P,L,40552,Pathogenic,Pathogenic_LP,PTPN11-related disorder; Noonan syndrome and Noonan-related syndrome; Juvenile myelomonocytic leukemia,PTP,12.97,3.41,20.39,20.24,11.85,3.41,18.74,0.4
+P491S,491,P,S,40550,Pathogenic,Pathogenic_LP,PTPN11-related disorder; Noonan syndrome and Noonan-related syndrome; Juvenile myelomonocytic leukemia,PTP,12.97,3.41,20.39,20.24,11.85,3.41,18.74,0.4
+P491T,491,P,T,40549,Pathogenic/Likely pathogenic,Pathogenic_LP,Cardiovascular phenotype; Noonan syndrome; Noonan syndrome 1,PTP,12.97,3.41,20.39,20.24,11.85,3.41,18.74,0.4
+I494V,494,I,V,1699736,Uncertain significance,VUS,not provided,PTP,9.84,7.22,17.34,17.12,11.27,7.22,13.89,0.25
+Q495K,495,Q,K,1693343,Uncertain significance,VUS,Cardiovascular phenotype; not provided,PTP,9.21,3.68,14.36,14.26,9.93,3.68,16.8,0.34
+Q495R,495,Q,R,1305520,Uncertain significance,VUS,not provided,PTP,9.21,3.68,14.36,14.26,9.93,3.68,16.8,0.34
+V497A,497,V,A,4685188,Uncertain significance,VUS,not provided; Cardiovascular phenotype,PTP,9.91,8.71,15.15,14.81,15.06,8.71,11.79,0.34
+V497L,497,V,L,4992286,Uncertain significance,VUS,PTPN11-related disorder,PTP,9.91,8.71,15.15,14.81,15.06,8.71,11.79,0.34
+V497M,497,V,M,1211341,Uncertain significance,VUS,not provided,PTP,9.91,8.71,15.15,14.81,15.06,8.71,11.79,0.34
+R498L,498,R,L,40554,Pathogenic,Pathogenic_LP,Noonan syndrome and Noonan-related syndrome; Noonan syndrome; Noonan syndrome with multiple lentigines,PTP,6.19,7.85,11.72,11.44,7.44,7.44,13.29,0.45
+R498Q,498,R,Q,1805026,Likely pathogenic,Pathogenic_LP,not provided; Noonan syndrome 1,PTP,6.19,7.85,11.72,11.44,7.44,7.44,13.29,0.45
+R498W,498,R,W,40553,Pathogenic/Likely pathogenic,Pathogenic_LP,PTPN11-related disorder; Pigmentary skin disorders; Cardiovascular phenotype,PTP,6.19,7.85,11.72,11.44,7.44,7.44,13.29,0.45
+S499A,499,S,A,2587735,Uncertain significance,VUS,Cardiovascular phenotype,PTP,8.9,9.01,11.46,11.08,13.75,9.01,15.79,0.58
+S499C,499,S,C,2903027,Uncertain significance,VUS,RASopathy,PTP,8.9,9.01,11.46,11.08,13.75,9.01,15.79,0.58
+S499F,499,S,F,981535,Uncertain significance,VUS,not specified; RASopathy,PTP,8.9,9.01,11.46,11.08,13.75,9.01,15.79,0.58
+S499P,499,S,P,1709139,Likely pathogenic,Pathogenic_LP,Noonan syndrome 1,PTP,8.9,9.01,11.46,11.08,13.75,9.01,15.79,0.58
+S499T,499,S,T,633380,Uncertain significance,VUS,not specified,PTP,8.9,9.01,11.46,11.08,13.75,9.01,15.79,0.58
+Q500E,500,Q,E,1463473,Uncertain significance,VUS,not provided; RASopathy; Juvenile myelomonocytic leukemia,PTP,9.19,11.66,12.58,12.62,15.92,11.66,13.86,0.46
+Q500H,500,Q,H,981536,Uncertain significance,VUS,Noonan syndrome,PTP,9.19,11.66,12.58,12.62,15.92,11.66,13.86,0.46
+Q500R,500,Q,R,984450,Uncertain significance,VUS,not specified; Noonan syndrome 1; RASopathy,PTP,9.19,11.66,12.58,12.62,15.92,11.66,13.86,0.46
+R501K,501,R,K,40555,Pathogenic/Likely pathogenic,Pathogenic_LP,Monogenic short statue; Depressed nasal ridge; Wide nasal bridge,PTP,6.58,13.03,11.41,11.68,13.57,11.41,7.67,0.36
+S502A,502,S,A,40556,Pathogenic,Pathogenic_LP,Autosomal dominant PTPN11-related disorders; PTPN11-related disorder; Cardiovascular phenotype,PTP,2.95,14.03,8.06,8.17,11.95,8.06,9.75,0.76
+S502L,502,S,L,40557,Pathogenic,Pathogenic_LP,PTPN11-related disorder; RASopathy; not provided,PTP,2.95,14.03,8.06,8.17,11.95,8.06,9.75,0.76
+S502P,502,S,P,4530411,Likely pathogenic,Pathogenic_LP,Noonan syndrome 1; not provided,PTP,2.95,14.03,8.06,8.17,11.95,8.06,9.75,0.76
+S502T,502,S,T,13332,Pathogenic,Pathogenic_LP,PTPN11-related disorder; Cardiovascular phenotype; Juvenile myelomonocytic leukemia,PTP,2.95,14.03,8.06,8.17,11.95,8.06,9.75,0.76
+G503A,503,G,A,162464,Pathogenic,Pathogenic_LP,PTPN11-related disorder; not provided,PTP,3.56,13.0,11.51,11.49,10.11,10.11,9.02,0.6
+G503E,503,G,E,40561,Pathogenic/Likely pathogenic,Pathogenic_LP,PTPN11-related disorder; Cardiovascular phenotype; Metachondromatosis,PTP,3.56,13.0,11.51,11.49,10.11,10.11,9.02,0.6
+G503R,503,G,R,40559,Pathogenic,Pathogenic_LP,Monogenic short statue; Noonan syndrome and Noonan-related syndrome; PTPN11-related disorder,PTP,3.56,13.0,11.51,11.49,10.11,10.11,9.02,0.6
+G503V,503,G,V,40560,other,Other,Embryonal rhabdomyosarcoma,PTP,3.56,13.0,11.51,11.49,10.11,10.11,9.02,0.6
+G503W,503,G,W,3894635,Conflicting classifications of pathogenicity,Conflicting,Cardiovascular phenotype; not provided,PTP,3.56,13.0,11.51,11.49,10.11,10.11,9.02,0.6
+M504I,504,M,I,4808314,Uncertain significance,VUS,RASopathy,PTP,5.8,11.34,13.98,13.98,10.72,10.72,8.12,0.14
+M504T,504,M,T,5007629,Likely pathogenic,Pathogenic_LP,Noonan syndrome 1,PTP,5.8,11.34,13.98,13.98,10.72,10.72,8.12,0.14
+M504V,504,M,V,40562,Pathogenic,Pathogenic_LP,Noonan syndrome,PTP,5.8,11.34,13.98,13.98,10.72,10.72,8.12,0.14
+Q506P,506,Q,P,40563,Pathogenic,Pathogenic_LP,RASopathy,PTP,2.98,12.9,13.23,13.15,6.08,6.08,7.69,0.68
+T507K,507,T,K,265307,Pathogenic/Likely pathogenic,Pathogenic_LP,Non-immune hydrops fetalis; not provided; Noonan syndrome and Noonan-related syndrome,PTP,3.58,11.47,18.88,18.76,5.97,5.97,11.13,0.75
+A509V,509,A,V,4803098,Uncertain significance,VUS,RASopathy,PTP,6.89,13.25,24.0,23.86,6.99,6.99,13.71,0.61
+Q510E,510,Q,E,40566,Pathogenic,Pathogenic_LP,Cardiovascular phenotype; Autosomal dominant PTPN11-related disorders; PTPN11-related disorder,PTP,2.97,12.43,19.21,19.15,9.16,9.16,7.39,0.3
+Q510H,510,Q,H,811634,Pathogenic,Pathogenic_LP,PTPN11-related disorder; not specified; Noonan syndrome 1,PTP,2.97,12.43,19.21,19.15,9.16,9.16,7.39,0.3
+Q510K,510,Q,K,4530410,Pathogenic,Pathogenic_LP,RASopathy,PTP,2.97,12.43,19.21,19.15,9.16,9.16,7.39,0.3
+Q510L,510,Q,L,981537,Conflicting classifications of pathogenicity,Conflicting,PTPN11-related disorder; RASopathy; Noonan syndrome and Noonan-related syndrome,PTP,2.97,12.43,19.21,19.15,9.16,9.16,7.39,0.3
+Q510P,510,Q,P,13344,Pathogenic,Pathogenic_LP,Noonan syndrome with multiple lentigines,PTP,2.97,12.43,19.21,19.15,9.16,9.16,7.39,0.3
+Q510R,510,Q,R,13345,Pathogenic/Likely pathogenic,Pathogenic_LP,Inborn errors of metabolism; PTPN11-related disorder; Cardiovascular phenotype,PTP,2.97,12.43,19.21,19.15,9.16,9.16,7.39,0.3
+I514V,514,I,V,2453878,Uncertain significance,VUS,Cardiovascular phenotype,PTP,10.58,11.83,23.6,23.58,13.09,11.83,12.56,0.25
+M516T,516,M,T,944057,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy,PTP,15.52,14.78,31.37,31.32,14.98,14.78,18.93,0.62
+M516V,516,M,V,2568097,Uncertain significance,VUS,not provided; Cardiovascular phenotype,PTP,15.52,14.78,31.37,31.32,14.98,14.78,18.93,0.62
+V518F,518,V,F,1775089,Uncertain significance,VUS,Cardiovascular phenotype; RASopathy; PTPN11-related disorder,PTP,17.67,14.73,30.73,30.55,18.73,14.73,18.61,0.28
+V518G,518,V,G,2500650,Uncertain significance,VUS,RASopathy; Cardiovascular phenotype; not provided,PTP,17.67,14.73,30.73,30.55,18.73,14.73,18.61,0.28
+V518I,518,V,I,3637668,Uncertain significance,VUS,RASopathy,PTP,17.67,14.73,30.73,30.55,18.73,14.73,18.61,0.28
+H520R,520,H,R,3637669,Uncertain significance,VUS,RASopathy,PTP,20.49,19.66,36.18,36.18,21.51,19.66,21.56,0.29
+I522M,522,I,M,1775392,Uncertain significance,VUS,Cardiovascular phenotype,PTP,23.61,18.46,37.05,36.82,23.78,18.46,24.16,0.53
+I522T,522,I,T,3061835,Uncertain significance,VUS,Duane retraction syndrome; Cardiovascular phenotype; RASopathy,PTP,23.61,18.46,37.05,36.82,23.78,18.46,24.16,0.53
+E523D,523,E,D,561713,Uncertain significance,VUS,not provided,PTP,24.19,21.7,40.08,40.05,23.57,21.7,26.39,0.77
+E523G,523,E,G,4614768,Uncertain significance,VUS,Cardiovascular phenotype,PTP,24.19,21.7,40.08,40.05,23.57,21.7,26.39,0.77
+Q526L,526,Q,L,4918677,Likely pathogenic,Pathogenic_LP,PTPN11-related disorder,PTP,29.42,22.95,42.76,42.54,28.15,22.95,29.78,
+Q526R,526,Q,R,4147365,Uncertain significance,VUS,Cardiovascular phenotype,PTP,29.42,22.95,42.76,42.54,28.15,22.95,29.78,
+R527C,527,R,C,488166,Conflicting classifications of pathogenicity,Conflicting,Noonan syndrome 1; Metachondromatosis; not specified,PTP,30.96,28.09,45.69,45.72,32.03,28.09,31.2,
+R527H,527,R,H,1197241,Uncertain significance,VUS,not provided; Cardiovascular phenotype,PTP,30.96,28.09,45.69,45.72,32.03,28.09,31.2,
+R527L,527,R,L,3784955,Uncertain significance,VUS,Cardiovascular phenotype; not provided,PTP,30.96,28.09,45.69,45.72,32.03,28.09,31.2,

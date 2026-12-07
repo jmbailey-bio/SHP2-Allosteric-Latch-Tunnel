@@ -1,0 +1,142 @@
+{
+  "n_genes": 10,
+  "ptpn11_vs_ptpn6": {
+    "PTPN11": {
+      "gene": "PTPN11",
+      "ensembl_id": "ENSG00000179295",
+      "approved_name": "protein tyrosine phosphatase non-receptor type 11",
+      "lof_oe": 0.0761,
+      "lof_oe_lower": 0.0417,
+      "lof_oe_upper_loeuf": 0.1503,
+      "lof_pLI": 1.0,
+      "lof_obs": 6,
+      "lof_exp": 78.8,
+      "lof_upper_bin6": 0,
+      "mis_oe": 0.5183,
+      "mis_oe_upper": 0.5638,
+      "mis_z_score": 5.607,
+      "syn_z_score": 1.562,
+      "sm_tractability_flags": "Advanced Clinical; Structure with Ligand; High-Quality Ligand; Druggable Family",
+      "n_safety_liabilities": 1
+    },
+    "PTPN6": {
+      "gene": "PTPN6",
+      "ensembl_id": "ENSG00000111679",
+      "approved_name": "protein tyrosine phosphatase non-receptor type 6",
+      "lof_oe": 0.2208,
+      "lof_oe_lower": 0.1526,
+      "lof_oe_upper_loeuf": 0.3273,
+      "lof_pLI": 1.0,
+      "lof_obs": 18,
+      "lof_exp": 81.5,
+      "lof_upper_bin6": 0,
+      "mis_oe": 0.6296,
+      "mis_oe_upper": 0.6779,
+      "mis_z_score": 4.452,
+      "syn_z_score": 0.333,
+      "sm_tractability_flags": "High-Quality Ligand; Med-Quality Pocket",
+      "n_safety_liabilities": 1
+    }
+  },
+  "most_constrained_by_loeuf": [
+    {
+      "gene": "PTPN11",
+      "lof_oe": 0.0761,
+      "lof_oe_upper_loeuf": 0.1503,
+      "mis_z_score": 5.607
+    },
+    {
+      "gene": "SOS1",
+      "lof_oe": 0.1586,
+      "lof_oe_upper_loeuf": 0.2215,
+      "mis_z_score": 3.862
+    },
+    {
+      "gene": "KRAS",
+      "lof_oe": 0.0477,
+      "lof_oe_upper_loeuf": 0.2264,
+      "mis_z_score": 3.287
+    },
+    {
+      "gene": "BRAF",
+      "lof_oe": 0.153,
+      "lof_oe_upper_loeuf": 0.2323,
+      "mis_z_score": 5.52
+    },
+    {
+      "gene": "PTPN6",
+      "lof_oe": 0.2208,
+      "lof_oe_upper_loeuf": 0.3273,
+      "mis_z_score": 4.452
+    },
+    {
+      "gene": "GAB1",
+      "lof_oe": 0.2857,
+      "lof_oe_upper_loeuf": 0.4192,
+      "mis_z_score": 1.841
+    },
+    {
+      "gene": "EGFR",
+      "lof_oe": 0.4056,
+      "lof_oe_upper_loeuf": 0.5047,
+      "mis_z_score": 2.919
+    },
+    {
+      "gene": "MAP2K1",
+      "lof_oe": 0.3452,
+      "lof_oe_upper_loeuf": 0.5243,
+      "mis_z_score": 4.477
+    },
+    {
+      "gene": "NRAS",
+      "lof_oe": 0.2816,
+      "lof_oe_upper_loeuf": 0.5558,
+      "mis_z_score": 2.477
+    },
+    {
+      "gene": "MAP2K2",
+      "lof_oe": 0.5494,
+      "lof_oe_upper_loeuf": 0.7727,
+      "mis_z_score": 1.734
+    }
+  ],
+  "safety_liabilities_by_gene": {
+    "PTPN11": [
+      "regulation of catalytic activity"
+    ],
+    "PTPN6": [
+      "regulation of catalytic activity"
+    ],
+    "SOS1": [],
+    "KRAS": [],
+    "NRAS": [],
+    "BRAF": [
+      "heart disease"
+    ],
+    "MAP2K1": [],
+    "MAP2K2": [],
+    "EGFR": [
+      "ALT increase",
+      "AST increase",
+      "Diarrhea",
+      "Hepatotoxicity",
+      "Skin rash",
+      "alopecia",
+      "cardiomyopathy",
+      "conjunctival hemorrhage",
+      "decreased appetite",
+      "diarrhea",
+      "diarrhoea",
+      "drug toxicity",
+      "epithelial inflammation",
+      "heart disease",
+      "hypertension",
+      "interstitial lung disease",
+      "ocular keratitis",
+      "rash",
+      "regulation of catalytic activity",
+      "weight loss"
+    ],
+    "GAB1": []
+  }
+}

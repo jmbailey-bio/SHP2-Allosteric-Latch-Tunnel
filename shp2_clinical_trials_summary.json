@@ -1,0 +1,340 @@
+{
+  "total_interventional_shp2_trials": 48,
+  "healthy_volunteer_pk_trials": 2,
+  "oncology_therapeutic_trials": 46,
+  "total_oncology_enrollment": 4612,
+  "enrollment_type_trial_counts": {
+    "ACTUAL": 34,
+    "ESTIMATED": 12
+  },
+  "enrollment_type_participant_sums": {
+    "ACTUAL": 2763,
+    "ESTIMATED": 1849
+  },
+  "multi_arm_master_protocol_trials": [
+    {
+      "nct_id": "NCT04866134",
+      "primary_agent": "ERAS-601",
+      "enrollment": 85,
+      "enrollment_type": "ACTUAL",
+      "partner_classes": "MAPK_MEK_ERK_RAF"
+    },
+    {
+      "nct_id": "NCT04959981",
+      "primary_agent": "ERAS-601",
+      "enrollment": 24,
+      "enrollment_type": "ACTUAL",
+      "partner_classes": "KRAS_G12C"
+    },
+    {
+      "nct_id": "NCT05279859",
+      "primary_agent": "ERAS-601",
+      "enrollment": 0,
+      "enrollment_type": "ACTUAL",
+      "partner_classes": "FLT3"
+    },
+    {
+      "nct_id": "NCT04449874",
+      "primary_agent": "GDC-1971 / RLY-1971 (migoprotafib)",
+      "enrollment": 498,
+      "enrollment_type": "ESTIMATED",
+      "partner_classes": "KRAS_G12C"
+    },
+    {
+      "nct_id": "NCT06704724",
+      "primary_agent": "PF-07284892",
+      "enrollment": 30,
+      "enrollment_type": "ACTUAL",
+      "partner_classes": "Other_Partner"
+    },
+    {
+      "nct_id": "NCT04185883",
+      "primary_agent": "TNO155 (batoprotafib)",
+      "enrollment": 610,
+      "enrollment_type": "ACTUAL",
+      "partner_classes": "KRAS_G12C"
+    },
+    {
+      "nct_id": "NCT04292119",
+      "primary_agent": "TNO155 (batoprotafib)",
+      "enrollment": 96,
+      "enrollment_type": "ESTIMATED",
+      "partner_classes": "ALK_MET_RTK"
+    },
+    {
+      "nct_id": "NCT04294160",
+      "primary_agent": "TNO155 (batoprotafib)",
+      "enrollment": 122,
+      "enrollment_type": "ACTUAL",
+      "partner_classes": "MAPK_MEK_ERK_RAF"
+    },
+    {
+      "nct_id": "NCT04699188",
+      "primary_agent": "TNO155 (batoprotafib)",
+      "enrollment": 344,
+      "enrollment_type": "ACTUAL",
+      "partner_classes": "KRAS_G12C; ICI_PD1_PDL1"
+    },
+    {
+      "nct_id": "NCT07468071",
+      "primary_agent": "TNO155 (batoprotafib)",
+      "enrollment": 25,
+      "enrollment_type": "ACTUAL",
+      "partner_classes": "KRAS_G12C"
+    }
+  ],
+  "multi_arm_master_protocol_enrollment_sum": 1834,
+  "binding_site_class_oncology": {
+    "Disclosed_Tunnel_Allosteric": 38,
+    "Undisclosed_Clinical_Allosteric": 8
+  },
+  "binding_site_note": "All structurally disclosed clinical SHP2 inhibitors target the interdomain Tunnel site; zero Latch or Groove modulators have entered clinical trials. Early Phase 1 agents without public chemical/structural disclosure are explicitly classified as Undisclosed_Clinical_Allosteric.",
+  "icp189_registry_footnote": "NCT05370755 (ICP-189) mentions a planned anti-PD-1 combination in its brief title, but its sole registered experimental armGroup in ClinicalTrials.gov is Phase Ia ICP-189 monotherapy; classified strictly by registered armGroups as Monotherapy.",
+  "status_counts_all": {
+    "COMPLETED": 15,
+    "TERMINATED": 13,
+    "UNKNOWN": 8,
+    "ACTIVE_NOT_RECRUITING": 6,
+    "WITHDRAWN": 3,
+    "RECRUITING": 2,
+    "NOT_YET_RECRUITING": 1
+  },
+  "status_bucket_oncology": {
+    "Completed": 15,
+    "Discontinued": 14,
+    "Active": 9,
+    "Unknown_Other": 8
+  },
+  "phase_counts_oncology": {
+    "PHASE1": 30,
+    "PHASE1/PHASE2": 14,
+    "PHASE3": 1,
+    "PHASE2": 1
+  },
+  "regimen_counts_oncology": {
+    "Combination": 27,
+    "Monotherapy": 16,
+    "Mono+Combo_Basket": 3
+  },
+  "monotherapy_oncology_n": 16,
+  "monotherapy_active_n": 2,
+  "monotherapy_discontinued_n": 2,
+  "monotherapy_completed_n": 5,
+  "combination_oncology_n": 30,
+  "combination_active_n": 7,
+  "combination_discontinued_n": 12,
+  "combination_completed_n": 10,
+  "combo_vs_mono_active_retention_fisher": {
+    "table_2x2": [
+      [
+        7,
+        23
+      ],
+      [
+        2,
+        14
+      ]
+    ],
+    "odds_ratio": 2.13,
+    "ci95_low": 0.387,
+    "ci95_high": 11.734,
+    "fisher_p": 0.4627701306741999,
+    "haldane_correction": false
+  },
+  "mono_vs_combo_discontinuation_fisher": {
+    "table_2x2": [
+      [
+        2,
+        14
+      ],
+      [
+        12,
+        18
+      ]
+    ],
+    "odds_ratio": 0.214,
+    "ci95_low": 0.041,
+    "ci95_high": 1.118,
+    "fisher_p": 0.0915088663094802,
+    "haldane_correction": false
+  },
+  "calendar_era_confounding": {
+    "monotherapy_median_start_year": 2021.0,
+    "combination_median_start_year": 2021.0,
+    "start_year_mwu_p": 0.2967883676155555,
+    "note": "Earlier initiation of first-generation monotherapy cohorts contributes calendar-time confounding alongside biological escape/lack of single-agent durability."
+  },
+  "partner_class_counts_oncology": {
+    "None_Monotherapy": 16,
+    "KRAS_G12C": 13,
+    "ICI_PD1_PDL1": 8,
+    "EGFR": 8,
+    "MAPK_MEK_ERK_RAF": 7,
+    "ALK_MET_RTK": 2,
+    "FLT3": 1,
+    "Other_Partner": 1,
+    "CDK4_6": 1
+  },
+  "phase3_trials": [
+    {
+      "nct_id": "NCT06416410",
+      "primary_agent": "JAB-3312 (sitneprotafib)",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "partner_classes": "KRAS_G12C",
+      "enrollment": 392
+    }
+  ],
+  "agent_summary": [
+    {
+      "agent": "TNO155 (batoprotafib)",
+      "n_oncology_trials": 8,
+      "active": 3,
+      "completed": 1,
+      "discontinued": 3,
+      "unknown": 1,
+      "combo_trials": 8,
+      "total_enrollment": 1632
+    },
+    {
+      "agent": "BBP-398 (IACS-15509 / BMS-986466)",
+      "n_oncology_trials": 6,
+      "active": 0,
+      "completed": 0,
+      "discontinued": 6,
+      "unknown": 0,
+      "combo_trials": 4,
+      "total_enrollment": 137
+    },
+    {
+      "agent": "ERAS-601",
+      "n_oncology_trials": 5,
+      "active": 1,
+      "completed": 3,
+      "discontinued": 1,
+      "unknown": 0,
+      "combo_trials": 4,
+      "total_enrollment": 211
+    },
+    {
+      "agent": "JAB-3312 (sitneprotafib)",
+      "n_oncology_trials": 5,
+      "active": 2,
+      "completed": 3,
+      "discontinued": 0,
+      "unknown": 0,
+      "combo_trials": 3,
+      "total_enrollment": 747
+    },
+    {
+      "agent": "RMC-4630 (vociprotafib)",
+      "n_oncology_trials": 5,
+      "active": 0,
+      "completed": 2,
+      "discontinued": 2,
+      "unknown": 1,
+      "combo_trials": 4,
+      "total_enrollment": 382
+    },
+    {
+      "agent": "GDC-1971 / RLY-1971 (migoprotafib)",
+      "n_oncology_trials": 4,
+      "active": 1,
+      "completed": 3,
+      "discontinued": 0,
+      "unknown": 0,
+      "combo_trials": 3,
+      "total_enrollment": 621
+    },
+    {
+      "agent": "JAB-3068",
+      "n_oncology_trials": 3,
+      "active": 0,
+      "completed": 3,
+      "discontinued": 0,
+      "unknown": 0,
+      "combo_trials": 1,
+      "total_enrollment": 176
+    },
+    {
+      "agent": "ET0038",
+      "n_oncology_trials": 2,
+      "active": 0,
+      "completed": 0,
+      "discontinued": 0,
+      "unknown": 2,
+      "combo_trials": 0,
+      "total_enrollment": 71
+    },
+    {
+      "agent": "PF-07284892",
+      "n_oncology_trials": 2,
+      "active": 0,
+      "completed": 0,
+      "discontinued": 2,
+      "unknown": 0,
+      "combo_trials": 2,
+      "total_enrollment": 83
+    },
+    {
+      "agent": "BPI-442096",
+      "n_oncology_trials": 1,
+      "active": 0,
+      "completed": 0,
+      "discontinued": 0,
+      "unknown": 1,
+      "combo_trials": 0,
+      "total_enrollment": 230
+    },
+    {
+      "agent": "GH21",
+      "n_oncology_trials": 1,
+      "active": 1,
+      "completed": 0,
+      "discontinued": 0,
+      "unknown": 0,
+      "combo_trials": 1,
+      "total_enrollment": 152
+    },
+    {
+      "agent": "HBI-2376",
+      "n_oncology_trials": 1,
+      "active": 1,
+      "completed": 0,
+      "discontinued": 0,
+      "unknown": 0,
+      "combo_trials": 0,
+      "total_enrollment": 42
+    },
+    {
+      "agent": "HS-10381",
+      "n_oncology_trials": 1,
+      "active": 0,
+      "completed": 0,
+      "discontinued": 0,
+      "unknown": 1,
+      "combo_trials": 0,
+      "total_enrollment": 51
+    },
+    {
+      "agent": "ICP-189",
+      "n_oncology_trials": 1,
+      "active": 0,
+      "completed": 0,
+      "discontinued": 0,
+      "unknown": 1,
+      "combo_trials": 0,
+      "total_enrollment": 22
+    },
+    {
+      "agent": "SH3809",
+      "n_oncology_trials": 1,
+      "active": 0,
+      "completed": 0,
+      "discontinued": 0,
+      "unknown": 1,
+      "combo_trials": 0,
+      "total_enrollment": 55
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "quarters": [
+    "2024Q4",
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4",
+    "2026Q1",
+    "2026Q2",
+    "2026Q3"
+  ],
+  "deduplication_audit": {
+    "raw_demo_rows": 3269380,
+    "unique_caseids_pre_delete": 2893356,
+    "fda_deleted_caseids_total_list": 40657,
+    "fda_deleted_caseids_in_window": 12062,
+    "final_deduplicated_cases": 2881294,
+    "role_filter": "PS (Primary Suspect) only",
+    "nsclc_linkage": "INDI joined strictly on (primaryid, indi_drug_seq == ps_drug_seq)"
+  },
+  "osimertinib_2024q4_reversioning_audit": {
+    "raw_2024q4_ps_caseids": 1251,
+    "raw_2024q4_ps_deleted_by_fda": 11,
+    "raw_2024q4_ps_latest_quarter_breakdown": {
+      "2024Q4": 11,
+      "2025Q3": 1220,
+      "2025Q4": 4,
+      "2026Q1": 1,
+      "2026Q2": 4
+    },
+    "active_ps_first_seen_2024q4_total": 1239,
+    "active_ps_first_seen_2024q4_remaining_in_2024q4": 11,
+    "active_ps_first_seen_2024q4_reversioned_to_2025q3": 1219,
+    "active_ps_first_seen_2024q4_reversioned_to_2025q3_pct": 98.4,
+    "active_ps_first_seen_2024q4_reversioned_any_later_q": 1228,
+    "active_ps_first_seen_2024q4_reversioned_any_later_q_pct": 99.1,
+    "active_ps_first_seen_2024q4_latest_quarter_breakdown": {
+      "2024Q4": 11,
+      "2025Q3": 1219,
+      "2025Q4": 4,
+      "2026Q1": 1,
+      "2026Q2": 4
+    }
+  },
+  "qtc_cluster_pt_breakdown": {
+    "TRAMETINIB_All_Indications": {
+      "cluster_cases": 6,
+      "qt_specific_cases": 4,
+      "pt_counts": {
+        "ELECTROCARDIOGRAM QT PROLONGED": 4,
+        "CARDIAC ARREST": 2,
+        "VENTRICULAR FIBRILLATION": 1
+      }
+    },
+    "TRAMETINIB_NSCLC_Only": {
+      "cluster_cases": 1,
+      "qt_specific_cases": 0,
+      "pt_counts": {
+        "CARDIAC ARREST": 1
+      }
+    },
+    "SOTORASIB_All_Indications": {
+      "cluster_cases": 9,
+      "qt_specific_cases": 9,
+      "pt_counts": {
+        "ELECTROCARDIOGRAM QT PROLONGED": 9
+      }
+    },
+    "SOTORASIB_NSCLC_Only": {
+      "cluster_cases": 0,
+      "qt_specific_cases": 0,
+      "pt_counts": {}
+    },
+    "ADAGRASIB_All_Indications": {
+      "cluster_cases": 8,
+      "qt_specific_cases": 6,
+      "pt_counts": {
+        "ELECTROCARDIOGRAM QT PROLONGED": 6,
+        "VENTRICULAR TACHYCARDIA": 1,
+        "CARDIAC ARREST": 1,
+        "BRADYCARDIA": 1
+      }
+    },
+    "ADAGRASIB_NSCLC_Only": {
+      "cluster_cases": 4,
+      "qt_specific_cases": 3,
+      "pt_counts": {
+        "ELECTROCARDIOGRAM QT PROLONGED": 3,
+        "CARDIAC ARREST": 1,
+        "VENTRICULAR TACHYCARDIA": 1
+      }
+    },
+    "OSIMERTINIB_All_Indications": {
+      "cluster_cases": 84,
+      "qt_specific_cases": 34,
+      "pt_counts": {
+        "CARDIAC ARREST": 39,
+        "ELECTROCARDIOGRAM QT PROLONGED": 29,
+        "TORSADE DE POINTES": 9,
+        "VENTRICULAR TACHYCARDIA": 8,
+        "BRADYCARDIA": 6,
+        "VENTRICULAR ARRHYTHMIA": 3,
+        "VENTRICULAR FIBRILLATION": 2,
+        "LONG QT SYNDROME": 2,
+        "SUDDEN CARDIAC DEATH": 1
+      }
+    },
+    "OSIMERTINIB_NSCLC_Only": {
+      "cluster_cases": 62,
+      "qt_specific_cases": 27,
+      "pt_counts": {
+        "CARDIAC ARREST": 28,
+        "ELECTROCARDIOGRAM QT PROLONGED": 22,
+        "TORSADE DE POINTES": 8,
+        "VENTRICULAR TACHYCARDIA": 7,
+        "VENTRICULAR ARRHYTHMIA": 3,
+        "VENTRICULAR FIBRILLATION": 2,
+        "LONG QT SYNDROME": 2,
+        "SUDDEN CARDIAC DEATH": 1,
+        "BRADYCARDIA": 1
+      }
+    }
+  },
+  "n_primary_contrasts_tested": 56,
+  "investigational_shp2_ps_reports_found": {},
+  "drug_profiles": {
+    "TRAMETINIB": {
+      "ps_all_indications": 1368,
+      "ps_nsclc_only": 88,
+      "nsclc_share_pct": 6.4,
+      "quarterly_ps": {
+        "2024Q4": 171,
+        "2025Q1": 161,
+        "2025Q2": 197,
+        "2025Q3": 187,
+        "2025Q4": 188,
+        "2026Q1": 134,
+        "2026Q2": 156,
+        "2026Q3": 174
+      },
+      "quarterly_ps_first_seen": {
+        "2024Q4": 196,
+        "2025Q1": 187,
+        "2025Q2": 202,
+        "2025Q3": 194,
+        "2025Q4": 178,
+        "2026Q1": 128,
+        "2026Q2": 145,
+        "2026Q3": 138
+      },
+      "cluster_counts_all": {
+        "Peripheral_Edema_Effusion": 71,
+        "Retinal_Ocular_Toxicity": 123,
+        "CPK_Elevation_Myopathy": 32,
+        "Hepatotoxicity_Transaminitis": 45,
+        "QTc_Prolongation_Arrhythmia": 6,
+        "ILD_Pneumonitis": 11,
+        "Urinary_Tract_Infection_NegCtrl": 8
+      },
+      "cluster_counts_nsclc": {
+        "Peripheral_Edema_Effusion": 6,
+        "Retinal_Ocular_Toxicity": 4,
+        "CPK_Elevation_Myopathy": 2,
+        "Hepatotoxicity_Transaminitis": 2,
+        "QTc_Prolongation_Arrhythmia": 1,
+        "ILD_Pneumonitis": 2,
+        "Urinary_Tract_Infection_NegCtrl": 1
+      },
+      "supp_counts_all": {
+        "Cardiomyopathy_LVEF": 28,
+        "Thrombocytopenia_Cytopenia": 43
+      },
+      "supp_counts_nsclc": {
+        "Cardiomyopathy_LVEF": 1,
+        "Thrombocytopenia_Cytopenia": 3
+      }
+    },
+    "SOTORASIB": {
+      "ps_all_indications": 833,
+      "ps_nsclc_only": 432,
+      "nsclc_share_pct": 51.9,
+      "quarterly_ps": {
+        "2024Q4": 131,
+        "2025Q1": 89,
+        "2025Q2": 111,
+        "2025Q3": 82,
+        "2025Q4": 65,
+        "2026Q1": 58,
+        "2026Q2": 160,
+        "2026Q3": 137
+      },
+      "quarterly_ps_first_seen": {
+        "2024Q4": 147,
+        "2025Q1": 92,
+        "2025Q2": 111,
+        "2025Q3": 76,
+        "2025Q4": 64,
+        "2026Q1": 52,
+        "2026Q2": 166,
+        "2026Q3": 125
+      },
+      "cluster_counts_all": {
+        "Peripheral_Edema_Effusion": 20,
+        "Retinal_Ocular_Toxicity": 2,
+        "CPK_Elevation_Myopathy": 12,
+        "Hepatotoxicity_Transaminitis": 119,
+        "QTc_Prolongation_Arrhythmia": 9,
+        "ILD_Pneumonitis": 15,
+        "Urinary_Tract_Infection_NegCtrl": 5
+      },
+      "cluster_counts_nsclc": {
+        "Peripheral_Edema_Effusion": 12,
+        "Retinal_Ocular_Toxicity": 0,
+        "CPK_Elevation_Myopathy": 8,
+        "Hepatotoxicity_Transaminitis": 74,
+        "QTc_Prolongation_Arrhythmia": 0,
+        "ILD_Pneumonitis": 9,
+        "Urinary_Tract_Infection_NegCtrl": 2
+      },
+      "supp_counts_all": {
+        "Cardiomyopathy_LVEF": 4,
+        "Thrombocytopenia_Cytopenia": 22
+      },
+      "supp_counts_nsclc": {
+        "Cardiomyopathy_LVEF": 2,
+        "Thrombocytopenia_Cytopenia": 15
+      }
+    },
+    "ADAGRASIB": {
+      "ps_all_indications": 375,
+      "ps_nsclc_only": 126,
+      "nsclc_share_pct": 33.6,
+      "quarterly_ps": {
+        "2024Q4": 67,
+        "2025Q1": 48,
+        "2025Q2": 54,
+        "2025Q3": 37,
+        "2025Q4": 26,
+        "2026Q1": 21,
+        "2026Q2": 51,
+        "2026Q3": 71
+      },
+      "quarterly_ps_first_seen": {
+        "2024Q4": 70,
+        "2025Q1": 54,
+        "2025Q2": 56,
+        "2025Q3": 36,
+        "2025Q4": 22,
+        "2026Q1": 20,
+        "2026Q2": 52,
+        "2026Q3": 65
+      },
+      "cluster_counts_all": {
+        "Peripheral_Edema_Effusion": 10,
+        "Retinal_Ocular_Toxicity": 4,
+        "CPK_Elevation_Myopathy": 2,
+        "Hepatotoxicity_Transaminitis": 11,
+        "QTc_Prolongation_Arrhythmia": 8,
+        "ILD_Pneumonitis": 8,
+        "Urinary_Tract_Infection_NegCtrl": 3
+      },
+      "cluster_counts_nsclc": {
+        "Peripheral_Edema_Effusion": 7,
+        "Retinal_Ocular_Toxicity": 1,
+        "CPK_Elevation_Myopathy": 1,
+        "Hepatotoxicity_Transaminitis": 7,
+        "QTc_Prolongation_Arrhythmia": 4,
+        "ILD_Pneumonitis": 4,
+        "Urinary_Tract_Infection_NegCtrl": 2
+      },
+      "supp_counts_all": {
+        "Cardiomyopathy_LVEF": 4,
+        "Thrombocytopenia_Cytopenia": 8
+      },
+      "supp_counts_nsclc": {
+        "Cardiomyopathy_LVEF": 1,
+        "Thrombocytopenia_Cytopenia": 4
+      }
+    },
+    "OSIMERTINIB": {
+      "ps_all_indications": 8634,
+      "ps_nsclc_only": 4680,
+      "nsclc_share_pct": 54.2,
+      "quarterly_ps": {
+        "2024Q4": 11,
+        "2025Q1": 9,
+        "2025Q2": 5,
+        "2025Q3": 3991,
+        "2025Q4": 942,
+        "2026Q1": 1155,
+        "2026Q2": 1309,
+        "2026Q3": 1212
+      },
+      "quarterly_ps_first_seen": {
+        "2024Q4": 1239,
+        "2025Q1": 934,
+        "2025Q2": 942,
+        "2025Q3": 974,
+        "2025Q4": 942,
+        "2026Q1": 1154,
+        "2026Q2": 1286,
+        "2026Q3": 1163
+      },
+      "cluster_counts_all": {
+        "Peripheral_Edema_Effusion": 295,
+        "Retinal_Ocular_Toxicity": 94,
+        "CPK_Elevation_Myopathy": 85,
+        "Hepatotoxicity_Transaminitis": 238,
+        "QTc_Prolongation_Arrhythmia": 84,
+        "ILD_Pneumonitis": 183,
+        "Urinary_Tract_Infection_NegCtrl": 57
+      },
+      "cluster_counts_nsclc": {
+        "Peripheral_Edema_Effusion": 191,
+        "Retinal_Ocular_Toxicity": 55,
+        "CPK_Elevation_Myopathy": 59,
+        "Hepatotoxicity_Transaminitis": 154,
+        "QTc_Prolongation_Arrhythmia": 62,
+        "ILD_Pneumonitis": 135,
+        "Urinary_Tract_Infection_NegCtrl": 41
+      },
+      "supp_counts_all": {
+        "Cardiomyopathy_LVEF": 110,
+        "Thrombocytopenia_Cytopenia": 323
+      },
+      "supp_counts_nsclc": {
+        "Cardiomyopathy_LVEF": 81,
+        "Thrombocytopenia_Cytopenia": 231
+      }
+    }
+  },
+  "supplementary_cardiac_cytopenia_checks": {
+    "All_Indications_TRAMETINIB_vs_OSIMERTINIB_Cardiomyopathy_LVEF": {
+      "a": 28,
+      "n_t": 1368,
+      "c": 110,
+      "n_o": 8634,
+      "ror": 1.619,
+      "ci95_low": 1.065,
+      "ci95_high": 2.462,
+      "fisher_p": 0.03275273768930145,
+      "haldane_applied": 0
+    },
+    "All_Indications_TRAMETINIB_vs_OSIMERTINIB_Thrombocytopenia_Cytopenia": {
+      "a": 43,
+      "n_t": 1368,
+      "c": 323,
+      "n_o": 8634,
+      "ror": 0.835,
+      "ci95_low": 0.604,
+      "ci95_high": 1.154,
+      "fisher_p": 0.31338102865480977,
+      "haldane_applied": 0
+    },
+    "NSCLC_Only_TRAMETINIB_vs_OSIMERTINIB_Cardiomyopathy_LVEF": {
+      "a": 1,
+      "n_t": 88,
+      "c": 81,
+      "n_o": 4680,
+      "ror": 0.653,
+      "ci95_low": 0.09,
+      "ci95_high": 4.743,
+      "fisher_p": 1.0,
+      "haldane_applied": 0
+    },
+    "NSCLC_Only_TRAMETINIB_vs_OSIMERTINIB_Thrombocytopenia_Cytopenia": {
+      "a": 3,
+      "n_t": 88,
+      "c": 231,
+      "n_o": 4680,
+      "ror": 0.68,
+      "ci95_low": 0.213,
+      "ci95_high": 2.166,
+      "fisher_p": 0.8008937121996909,
+      "haldane_applied": 0
+    }
+  },
+  "dailymed_label_details": {
+    "TRAMETINIB": {
+      "spl_title": "MEKINIST (TRAMETINIB) TABLET, FILM COATED MEKINIST (TRAMETINIB) POWDER, FOR SOLUTION [NOVARTIS PHARMACEUTICALS CORPORATION]",
+      "setid": "0002ad27-779d-42ab-83b5-bc65453412a1",
+      "spl_published_revision_date": "May 20, 2026",
+      "date_type_note": "DailyMed SPL publication/revision date (not original FDA approval date)",
+      "section5_subheaders": [
+        "5.1 New Primary Malignancies",
+        "5.2 Hemorrhage",
+        "5.3 Colitis and Gastrointestinal Perforation",
+        "5.4 Venous Thromboembolic Events",
+        "5.5 Cardiomyopathy",
+        "5.6 Ocular Toxicities",
+        "5.7 Interstitial Lung Disease/Pneumonitis",
+        "5.8 Serious Febrile Reactions",
+        "5.9 Serious Skin Toxicities",
+        "5.10 Hyperglycemia",
+        "5.11 Risks Associated with Combination Treatment",
+        "5.12 Hemophagocytic Lymphohistiocytosis",
+        "5.13 Embryo-Fetal Toxicity"
+      ],
+      "ocular_warning_scope": "Retinal_RVO_RPED (5.6 Ocular Toxicities)",
+      "warnings_excerpt": "5 WARNINGS AND PRECAUTIONS New Primary Malignancies, Cutaneous and Non-Cutaneous : Can occur when MEKINIST is used with dabrafenib. Monitor patients for new malignancies prior to, or while on therapy, and following discontinuation of treatment. ( 5.1 ) Hemorrhage : Major hemorrhagic events can occur. Monitor for signs and symptoms of bleeding. ( 5.2 ) Colitis and Gastrointestinal Perforation : Colitis and gastrointestinal perforation can occur in patients receiving MEKINIST. ( 5.3 ) Venous Throm"
+    },
+    "SOTORASIB": {
+      "spl_title": "LUMAKRAS (SOTORASIB) TABLET, COATED [AMGEN, INC]",
+      "setid": "c80a362c-7ac3-4894-a076-0691e68ef8c1",
+      "spl_published_revision_date": "Nov 09, 2026",
+      "date_type_note": "DailyMed SPL publication/revision date (not original FDA approval date)",
+      "section5_subheaders": [
+        "5.1 Hepatotoxicity",
+        "5.2 Interstitial Lung Disease (ILD)/Pneumonitis"
+      ],
+      "ocular_warning_scope": "None",
+      "warnings_excerpt": "5 WARNINGS AND PRECAUTIONS Hepatotoxicity: Monitor liver function tests every 3 weeks for the first 3 months of treatment then once monthly as clinically indicated. Consider administering systemic corticosteroids and withhold, reduce the dose, or permanently discontinue LUMAKRAS based on the severity. ( 2.3 , 5.1 ) Interstitial Lung Disease (ILD)/Pneumonitis: Monitor for new or worsening pulmonary symptoms. Immediately withhold LUMAKRAS for suspected ILD/pneumonitis and permanently discontinue i"
+    },
+    "ADAGRASIB": {
+      "spl_title": "KRAZATI (ADAGRASIB) TABLET, COATED [MIRATI THERAPEUTICS, INC]",
+      "setid": "0b8bf078-34c2-4f45-9012-38a8ac082b01",
+      "spl_published_revision_date": "Oct 23, 2026",
+      "date_type_note": "DailyMed SPL publication/revision date (not original FDA approval date)",
+      "section5_subheaders": [
+        "5.1 Gastrointestinal Adverse Reactions",
+        "5.2 QTc Interval Prolongation",
+        "5.3 Hepatotoxicity",
+        "5.4 Interstitial Lung Disease / Pneumonitis"
+      ],
+      "ocular_warning_scope": "None",
+      "warnings_excerpt": "5 WARNINGS AND PRECAUTIONS \u2022 Gastrointestinal Adverse Reactions : Monitor patients for diarrhea, nausea and vomiting and provide supportive care as needed. Withhold, reduce the dose or permanently discontinue based on severity. ( 2.3 , 5.1 ) \u2022 QTc Interval Prolongation: Avoid concomitant use of KRAZATI with other products with a known potential to prolong the QTc interval. Monitor ECG and electrolytes particularly potassium and magnesium, in patients at risk, and in patients taking medications k"
+    },
+    "OSIMERTINIB": {
+      "spl_title": "TAGRISSO (OSIMERTINIB) TABLET, FILM COATED [ASTRAZENECA PHARMACEUTICALS LP]",
+      "setid": "5e81b4a7-b971-45e1-9c31-29cea8c87ce7",
+      "spl_published_revision_date": "Sep 25, 2026",
+      "date_type_note": "DailyMed SPL publication/revision date (not original FDA approval date)",
+      "section5_subheaders": [
+        "5.1 Interstitial Lung Disease/Pneumonitis",
+        "5.2 QTc Interval Prolongation",
+        "5.3 Cardiomyopathy",
+        "5.4 Keratitis",
+        "5.5 Erythema Multiforme Major, Stevens-Johnson Syndrome, and Toxic Epidermal Necrolysis",
+        "5.6 Cutaneous Vasculitis",
+        "5.7 Aplastic Anemia",
+        "5.8 Myalgia or Myositis with Creatine Phosphokinase Elevation",
+        "5.9 Embryo-Fetal Toxicity"
+      ],
+      "ocular_warning_scope": "Anterior_Corneal (5.4 Keratitis; non-retinal)",
+      "warnings_excerpt": "5 WARNINGS AND PRECAUTIONS \u2022 Interstitial Lung Disease (ILD)/Pneumonitis : Monitor for new or worsening pulmonary symptoms indicative of ILD/pneumonitis. For patients receiving TAGRISSO who have not received recent definite platinum-based chemoradiation therapy, permanently discontinue TAGRISSO in patients diagnosed with ILD/Pneumonitis. For patients who received recent definitive platinum-based chemoradiation therapy with Grade 1 ILD/pneumonitis continue TAGRISSO or interrupt and restart, as ap"
+    }
+  },
+  "epistemology_note": "FAERS disproportionality analyses are observational and hypothesis-generating; they lack patient-exposure denominators and cannot establish causality or clinical incidence."
+}

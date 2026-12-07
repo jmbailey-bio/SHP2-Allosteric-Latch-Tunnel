@@ -1,0 +1,1192 @@
+{
+  "n_structures": 15,
+  "n_bound_complex_entries": 13,
+  "ptp_core_alignment_range": {
+    "ptp_rmsd_a_range_non_ref": [
+      0.31,
+      0.627
+    ],
+    "missing_res_4_525_range": [
+      21,
+      51
+    ]
+  },
+  "domain_partition": {
+    "N-SH2_core": "1-104",
+    "Linker_L1": "105-111",
+    "C-SH2": "112-220",
+    "PTP": "221-593",
+    "tripartite_note": "bsa_nsh2_plus_l1_a2 + bsa_csh2_a2 + bsa_ptp_a2 == bsa_total_a2 (Voronoi nearest-occluder exact additive partition)"
+  },
+  "sasa_convergence_160_vs_960": {
+    "max_abs_delta_a2": 10.26,
+    "mean_abs_delta_a2": 5.42,
+    "max_rel_shift_pct": 2.03,
+    "max_rel_shift_entry": "6BMR",
+    "29CY_vs_6BMR_160pt_delta_a2": 99.7,
+    "29CY_vs_6BMR_160pt_delta_pct": 23.9,
+    "29CY_vs_6BMR_960pt_delta_a2": 91.2,
+    "29CY_vs_6BMR_960pt_delta_pct": 21.5
+  },
+  "asu_packing_audit": {
+    "max_asu_extra_bsa_a2": 0.0,
+    "records": [
+      {
+        "entry_id": "29CY",
+        "pdb_id": "29CY",
+        "ligand": "DYV",
+        "primary_chain": "A",
+        "bsa_monomer_160pt_a2": 516.27,
+        "bsa_monomer_960pt_a2": 516.22,
+        "bsa_full_asu_160pt_a2": 516.27,
+        "bsa_asu_packing_delta_a2": 0.0,
+        "alt_chain_audit": {
+          "chain_alt": "B",
+          "bsa_alt_a2": 545.46,
+          "bsa_delta_a2": 29.19,
+          "pct_buried_alt": 70.7,
+          "kinematics_alt": {
+            "chain": "B",
+            "ptp_rmsd_a": 0.39,
+            "nsh2_rot_deg": 4.15,
+            "csh2_rot_deg": 5.05
+          }
+        }
+      },
+      {
+        "entry_id": "29MM",
+        "pdb_id": "29MM",
+        "ligand": "A1J30",
+        "primary_chain": "A",
+        "bsa_monomer_160pt_a2": 583.53,
+        "bsa_monomer_960pt_a2": 573.27,
+        "bsa_full_asu_160pt_a2": 583.53,
+        "bsa_asu_packing_delta_a2": 0.0,
+        "alt_chain_audit": {
+          "chain_alt": "B",
+          "bsa_alt_a2": 577.15,
+          "bsa_delta_a2": -6.38,
+          "pct_buried_alt": 85.88,
+          "kinematics_alt": {
+            "chain": "B",
+            "ptp_rmsd_a": 0.419,
+            "nsh2_rot_deg": 3.92,
+            "csh2_rot_deg": 5.09
+          }
+        }
+      },
+      {
+        "entry_id": "9TKU",
+        "pdb_id": "9TKU",
+        "ligand": "A1JWM",
+        "primary_chain": "A",
+        "bsa_monomer_160pt_a2": 544.07,
+        "bsa_monomer_960pt_a2": 551.72,
+        "bsa_full_asu_160pt_a2": 544.07,
+        "bsa_asu_packing_delta_a2": 0.0,
+        "alt_chain_audit": null
+      },
+      {
+        "entry_id": "9TKT",
+        "pdb_id": "9TKT",
+        "ligand": "A1JWN",
+        "primary_chain": "B",
+        "bsa_monomer_160pt_a2": 402.06,
+        "bsa_monomer_960pt_a2": 394.96,
+        "bsa_full_asu_160pt_a2": 402.06,
+        "bsa_asu_packing_delta_a2": 0.0,
+        "alt_chain_audit": {
+          "kinematics_alt": {
+            "chain": "A",
+            "ptp_rmsd_a": 0.39,
+            "nsh2_rot_deg": 4.03,
+            "csh2_rot_deg": 5.25
+          },
+          "ligand_present": false
+        }
+      },
+      {
+        "entry_id": "9R16",
+        "pdb_id": "9R16",
+        "ligand": "APO",
+        "chain_alt": {
+          "chain": "B",
+          "ptp_rmsd_a": 0.422,
+          "nsh2_rot_deg": 4.0,
+          "csh2_rot_deg": 5.18
+        }
+      },
+      {
+        "entry_id": "8WX7",
+        "pdb_id": "8WX7",
+        "ligand": "XD8",
+        "primary_chain": "A",
+        "bsa_monomer_160pt_a2": 568.95,
+        "bsa_monomer_960pt_a2": 559.75,
+        "bsa_full_asu_160pt_a2": 568.95,
+        "bsa_asu_packing_delta_a2": 0.0,
+        "alt_chain_audit": {
+          "chain_alt": "B",
+          "bsa_alt_a2": 566.76,
+          "bsa_delta_a2": -2.19,
+          "pct_buried_alt": 87.82,
+          "kinematics_alt": {
+            "chain": "B",
+            "ptp_rmsd_a": 0.53,
+            "nsh2_rot_deg": 3.83,
+            "csh2_rot_deg": 6.09
+          }
+        }
+      },
+      {
+        "entry_id": "8S07",
+        "pdb_id": "8S07",
+        "ligand": "A1H4K",
+        "primary_chain": "A",
+        "bsa_monomer_160pt_a2": 415.57,
+        "bsa_monomer_960pt_a2": 416.11,
+        "bsa_full_asu_160pt_a2": 415.57,
+        "bsa_asu_packing_delta_a2": 0.0,
+        "alt_chain_audit": {
+          "chain_alt": "B",
+          "bsa_alt_a2": 413.43,
+          "bsa_delta_a2": -2.14,
+          "pct_buried_alt": 97.08,
+          "kinematics_alt": {
+            "chain": "B",
+            "ptp_rmsd_a": 0.426,
+            "nsh2_rot_deg": 5.65,
+            "csh2_rot_deg": 5.81
+          }
+        }
+      },
+      {
+        "entry_id": "7JVM",
+        "pdb_id": "7JVM",
+        "ligand": "VKS",
+        "primary_chain": "A",
+        "bsa_monomer_160pt_a2": 539.47,
+        "bsa_monomer_960pt_a2": 539.88,
+        "bsa_full_asu_160pt_a2": 539.47,
+        "bsa_asu_packing_delta_a2": 0.0,
+        "alt_chain_audit": {
+          "chain_alt": "B",
+          "bsa_alt_a2": 536.95,
+          "bsa_delta_a2": -2.52,
+          "pct_buried_alt": 89.25,
+          "kinematics_alt": {
+            "chain": "B",
+            "ptp_rmsd_a": 0.379,
+            "nsh2_rot_deg": 3.58,
+            "csh2_rot_deg": 5.17
+          }
+        }
+      },
+      {
+        "entry_id": "7JVN",
+        "pdb_id": "7JVN",
+        "ligand": "VKP",
+        "primary_chain": "A",
+        "bsa_monomer_160pt_a2": 493.18,
+        "bsa_monomer_960pt_a2": 485.41,
+        "bsa_full_asu_160pt_a2": 493.18,
+        "bsa_asu_packing_delta_a2": 0.0,
+        "alt_chain_audit": {
+          "chain_alt": "B",
+          "bsa_alt_a2": 492.86,
+          "bsa_delta_a2": -0.32,
+          "pct_buried_alt": 87.02,
+          "kinematics_alt": {
+            "chain": "B",
+            "ptp_rmsd_a": 0.414,
+            "nsh2_rot_deg": 3.28,
+            "csh2_rot_deg": 4.89
+          }
+        }
+      },
+      {
+        "entry_id": "6WU8",
+        "pdb_id": "6WU8",
+        "ligand": "U9Y",
+        "primary_chain": "A",
+        "bsa_monomer_160pt_a2": 495.29,
+        "bsa_monomer_960pt_a2": 492.35,
+        "bsa_full_asu_160pt_a2": 495.29,
+        "bsa_asu_packing_delta_a2": 0.0,
+        "alt_chain_audit": {
+          "chain_alt": "B",
+          "bsa_alt_a2": 488.43,
+          "bsa_delta_a2": -6.86,
+          "pct_buried_alt": 88.24,
+          "kinematics_alt": {
+            "chain": "B",
+            "ptp_rmsd_a": 0.413,
+            "nsh2_rot_deg": 1.79,
+            "csh2_rot_deg": 4.17
+          }
+        }
+      },
+      {
+        "entry_id": "5EHR",
+        "pdb_id": "5EHR",
+        "ligand": "5OD",
+        "primary_chain": "A",
+        "bsa_monomer_160pt_a2": 482.23,
+        "bsa_monomer_960pt_a2": 478.04,
+        "bsa_full_asu_160pt_a2": 482.23,
+        "bsa_asu_packing_delta_a2": 0.0,
+        "alt_chain_audit": {
+          "chain_alt": "B",
+          "bsa_alt_a2": 478.21,
+          "bsa_delta_a2": -4.02,
+          "pct_buried_alt": 90.54,
+          "kinematics_alt": {
+            "chain": "B",
+            "ptp_rmsd_a": 0.392,
+            "nsh2_rot_deg": 3.48,
+            "csh2_rot_deg": 5.32
+          }
+        }
+      },
+      {
+        "entry_id": "6BMR",
+        "pdb_id": "6BMR",
+        "ligand": "DZV",
+        "primary_chain": "A",
+        "bsa_monomer_160pt_a2": 416.57,
+        "bsa_monomer_960pt_a2": 425.02,
+        "bsa_full_asu_160pt_a2": 416.57,
+        "bsa_asu_packing_delta_a2": 0.0,
+        "alt_chain_audit": {
+          "chain_alt": "B",
+          "bsa_alt_a2": 427.41,
+          "bsa_delta_a2": 10.84,
+          "pct_buried_alt": 68.73,
+          "kinematics_alt": {
+            "chain": "B",
+            "ptp_rmsd_a": 0.385,
+            "nsh2_rot_deg": 3.92,
+            "csh2_rot_deg": 4.81
+          }
+        }
+      },
+      {
+        "entry_id": "6BMU_5OD",
+        "pdb_id": "6BMU",
+        "ligand": "5OD",
+        "primary_chain": "A",
+        "bsa_monomer_160pt_a2": 482.37,
+        "bsa_monomer_960pt_a2": 478.76,
+        "bsa_full_asu_160pt_a2": 482.37,
+        "bsa_asu_packing_delta_a2": 0.0,
+        "alt_chain_audit": {
+          "chain_alt": "B",
+          "bsa_alt_a2": 469.8,
+          "bsa_delta_a2": -12.57,
+          "pct_buried_alt": 88.94,
+          "kinematics_alt": {
+            "chain": "B",
+            "ptp_rmsd_a": 0.375,
+            "nsh2_rot_deg": 3.68,
+            "csh2_rot_deg": 4.89
+          }
+        }
+      },
+      {
+        "entry_id": "6BMU_DZV",
+        "pdb_id": "6BMU",
+        "ligand": "DZV",
+        "primary_chain": "A",
+        "bsa_monomer_160pt_a2": 414.65,
+        "bsa_monomer_960pt_a2": 422.88,
+        "bsa_full_asu_160pt_a2": 414.65,
+        "bsa_asu_packing_delta_a2": 0.0,
+        "alt_chain_audit": {
+          "chain_alt": "B",
+          "bsa_alt_a2": 412.3,
+          "bsa_delta_a2": -2.35,
+          "pct_buried_alt": 66.77,
+          "kinematics_alt": {
+            "chain": "B",
+            "ptp_rmsd_a": 0.375,
+            "nsh2_rot_deg": 3.68,
+            "csh2_rot_deg": 4.89
+          }
+        }
+      },
+      {
+        "entry_id": "6CRF",
+        "pdb_id": "6CRF",
+        "ligand": "APO",
+        "chain_alt": {
+          "chain": "B",
+          "ptp_rmsd_a": 0.647,
+          "nsh2_rot_deg": 131.4,
+          "csh2_rot_deg": 116.57
+        }
+      }
+    ]
+  },
+  "site_summary": {
+    "Tunnel": {
+      "n_entries": 9,
+      "bsa_range_a2": [
+        402.06,
+        583.53
+      ],
+      "pct_buried_range": [
+        71.1,
+        91.6
+      ],
+      "nsh2_rot_range_deg": [
+        2.86,
+        6.12
+      ],
+      "csh2_rot_range_deg": [
+        3.17,
+        14.83
+      ]
+    },
+    "Latch": {
+      "n_entries": 3,
+      "bsa_range_a2": [
+        414.65,
+        516.27
+      ],
+      "pct_buried_range": [
+        67.2,
+        68.2
+      ],
+      "nsh2_rot_range_deg": [
+        3.2,
+        4.42
+      ],
+      "csh2_bsa_all_zero": true
+    },
+    "Groove": {
+      "n_entries": 1,
+      "bsa_a2": 415.57,
+      "pct_buried": 96.9,
+      "csh2_bsa_a2": 0.0
+    },
+    "Dual_Site_6BMU_combined_bsa_a2": 897.02,
+    "Open_6CRF_E76K": {
+      "nsh2_rot_deg": 134.17,
+      "nsh2_disp_a": 57.04,
+      "csh2_rot_deg": 120.75,
+      "csh2_disp_a": 10.99
+    }
+  },
+  "inter_site_geometry": {
+    "6BMU_5OD_to_DZV_min_a": 18.22,
+    "6BMU_5OD_to_DZV_centroid_a": 26.39,
+    "superposed_7JVM_to_29CY_min_a": 18.45,
+    "superposed_7JVM_to_29CY_centroid_a": 28.16,
+    "superposed_7JVM_to_8S07_min_a": 9.66,
+    "superposed_29CY_to_8S07_min_a": 14.75
+  },
+  "covalent_and_mutant_forensics": {
+    "29CY_chainA_LYS274_NZ_to_DYV_C29_a": 1.43,
+    "29CY_chainB_LYS274_NZ_to_DYV_C29_a": 1.431,
+    "29CY_LYS274_NZ_to_CYS459_SG_a": 22.44,
+    "9TKT_chainB_A1JWN_S_to_LYS492_NZ_a": 5.01,
+    "9TKT_chainB_A1JWN_S_to_LYS492_CE_a": 4.16,
+    "9TKT_chainB_A1JWN_S_to_ARG111_NH2_a": 5.65,
+    "9TKT_covalent_status": "Non-covalent hydrolyzed benzenesulfonic acid (A1JWN) in Chain B; no _struct_conn covalent bond",
+    "9R16_Y62D_conformation": "Closed in crystallo (N-SH2 rot 3.61 deg vs 4DGP; Chain B also verified)",
+    "9R16_Y62D_chainB_kinematics": {
+      "chain": "B",
+      "ptp_rmsd_a": 0.422,
+      "nsh2_rot_deg": 4.0,
+      "csh2_rot_deg": 5.18
+    },
+    "4DGP_TYR62_OH_min_dist_to_PTP_a": 3.36,
+    "9R16_ASP62_OD_min_dist_to_PTP_a": 4.29
+  },
+  "jaccard_matrix": {
+    "29CY": {
+      "29CY": 1.0,
+      "29MM": 0.0,
+      "9TKU": 0.0,
+      "9TKT": 0.0,
+      "8WX7": 0.0,
+      "8S07": 0.0,
+      "7JVM": 0.0,
+      "7JVN": 0.0,
+      "6WU8": 0.0,
+      "5EHR": 0.0,
+      "6BMR": 0.923,
+      "6BMU_5OD": 0.0,
+      "6BMU_DZV": 0.846
+    },
+    "29MM": {
+      "29CY": 0.0,
+      "29MM": 1.0,
+      "9TKU": 0.824,
+      "9TKT": 0.562,
+      "8WX7": 0.882,
+      "8S07": 0.0,
+      "7JVM": 0.882,
+      "7JVN": 0.882,
+      "6WU8": 0.875,
+      "5EHR": 0.875,
+      "6BMR": 0.0,
+      "6BMU_5OD": 0.875,
+      "6BMU_DZV": 0.0
+    },
+    "9TKU": {
+      "29CY": 0.0,
+      "29MM": 0.824,
+      "9TKU": 1.0,
+      "9TKT": 0.529,
+      "8WX7": 0.941,
+      "8S07": 0.0,
+      "7JVM": 0.833,
+      "7JVN": 0.833,
+      "6WU8": 0.938,
+      "5EHR": 0.938,
+      "6BMR": 0.0,
+      "6BMU_5OD": 0.938,
+      "6BMU_DZV": 0.0
+    },
+    "9TKT": {
+      "29CY": 0.0,
+      "29MM": 0.562,
+      "9TKU": 0.529,
+      "9TKT": 1.0,
+      "8WX7": 0.5,
+      "8S07": 0.0,
+      "7JVM": 0.588,
+      "7JVN": 0.588,
+      "6WU8": 0.562,
+      "5EHR": 0.562,
+      "6BMR": 0.0,
+      "6BMU_5OD": 0.562,
+      "6BMU_DZV": 0.0
+    },
+    "8WX7": {
+      "29CY": 0.0,
+      "29MM": 0.882,
+      "9TKU": 0.941,
+      "9TKT": 0.5,
+      "8WX7": 1.0,
+      "8S07": 0.0,
+      "7JVM": 0.889,
+      "7JVN": 0.889,
+      "6WU8": 0.882,
+      "5EHR": 0.882,
+      "6BMR": 0.0,
+      "6BMU_5OD": 0.882,
+      "6BMU_DZV": 0.0
+    },
+    "8S07": {
+      "29CY": 0.0,
+      "29MM": 0.0,
+      "9TKU": 0.0,
+      "9TKT": 0.0,
+      "8WX7": 0.0,
+      "8S07": 1.0,
+      "7JVM": 0.0,
+      "7JVN": 0.0,
+      "6WU8": 0.0,
+      "5EHR": 0.0,
+      "6BMR": 0.0,
+      "6BMU_5OD": 0.0,
+      "6BMU_DZV": 0.0
+    },
+    "7JVM": {
+      "29CY": 0.0,
+      "29MM": 0.882,
+      "9TKU": 0.833,
+      "9TKT": 0.588,
+      "8WX7": 0.889,
+      "8S07": 0.0,
+      "7JVM": 1.0,
+      "7JVN": 1.0,
+      "6WU8": 0.882,
+      "5EHR": 0.882,
+      "6BMR": 0.0,
+      "6BMU_5OD": 0.882,
+      "6BMU_DZV": 0.0
+    },
+    "7JVN": {
+      "29CY": 0.0,
+      "29MM": 0.882,
+      "9TKU": 0.833,
+      "9TKT": 0.588,
+      "8WX7": 0.889,
+      "8S07": 0.0,
+      "7JVM": 1.0,
+      "7JVN": 1.0,
+      "6WU8": 0.882,
+      "5EHR": 0.882,
+      "6BMR": 0.0,
+      "6BMU_5OD": 0.882,
+      "6BMU_DZV": 0.0
+    },
+    "6WU8": {
+      "29CY": 0.0,
+      "29MM": 0.875,
+      "9TKU": 0.938,
+      "9TKT": 0.562,
+      "8WX7": 0.882,
+      "8S07": 0.0,
+      "7JVM": 0.882,
+      "7JVN": 0.882,
+      "6WU8": 1.0,
+      "5EHR": 1.0,
+      "6BMR": 0.0,
+      "6BMU_5OD": 1.0,
+      "6BMU_DZV": 0.0
+    },
+    "5EHR": {
+      "29CY": 0.0,
+      "29MM": 0.875,
+      "9TKU": 0.938,
+      "9TKT": 0.562,
+      "8WX7": 0.882,
+      "8S07": 0.0,
+      "7JVM": 0.882,
+      "7JVN": 0.882,
+      "6WU8": 1.0,
+      "5EHR": 1.0,
+      "6BMR": 0.0,
+      "6BMU_5OD": 1.0,
+      "6BMU_DZV": 0.0
+    },
+    "6BMR": {
+      "29CY": 0.923,
+      "29MM": 0.0,
+      "9TKU": 0.0,
+      "9TKT": 0.0,
+      "8WX7": 0.0,
+      "8S07": 0.0,
+      "7JVM": 0.0,
+      "7JVN": 0.0,
+      "6WU8": 0.0,
+      "5EHR": 0.0,
+      "6BMR": 1.0,
+      "6BMU_5OD": 0.0,
+      "6BMU_DZV": 0.917
+    },
+    "6BMU_5OD": {
+      "29CY": 0.0,
+      "29MM": 0.875,
+      "9TKU": 0.938,
+      "9TKT": 0.562,
+      "8WX7": 0.882,
+      "8S07": 0.0,
+      "7JVM": 0.882,
+      "7JVN": 0.882,
+      "6WU8": 1.0,
+      "5EHR": 1.0,
+      "6BMR": 0.0,
+      "6BMU_5OD": 1.0,
+      "6BMU_DZV": 0.0
+    },
+    "6BMU_DZV": {
+      "29CY": 0.846,
+      "29MM": 0.0,
+      "9TKU": 0.0,
+      "9TKT": 0.0,
+      "8WX7": 0.0,
+      "8S07": 0.0,
+      "7JVM": 0.0,
+      "7JVN": 0.0,
+      "6WU8": 0.0,
+      "5EHR": 0.0,
+      "6BMR": 0.917,
+      "6BMU_5OD": 0.0,
+      "6BMU_DZV": 1.0
+    }
+  },
+  "motif_alignment_verification": {
+    "PTPN11": {
+      "N_SH2_FLxR": "FLAR",
+      "C_SH2_FLxR": "FLVR",
+      "PTP_WPD": "WPDHG",
+      "PTP_Ploop": "HCSAGIGR",
+      "PTP_Qloop": "QTEAQ"
+    },
+    "PTPN6": {
+      "N_SH2_FLxR": "FLAR",
+      "C_SH2_FLxR": "FLVR",
+      "PTP_WPD": "WPDHG",
+      "PTP_Ploop": "HCSAGIGR",
+      "PTP_Qloop": "QTEAQ"
+    },
+    "PTPN1": {
+      "N_SH2_FLxR": "N/A",
+      "C_SH2_FLxR": "N/A",
+      "PTP_WPD": "WPDFG",
+      "PTP_Ploop": "HCSAGIGR",
+      "PTP_Qloop": "QTADQ"
+    },
+    "PTPN2": {
+      "N_SH2_FLxR": "N/A",
+      "C_SH2_FLxR": "N/A",
+      "PTP_WPD": "WPDFG",
+      "PTP_Ploop": "HCSAGIGR",
+      "PTP_Qloop": "QTPDQ"
+    },
+    "PTPN12": {
+      "N_SH2_FLxR": "N/A",
+      "C_SH2_FLxR": "N/A",
+      "PTP_WPD": "WPDHD",
+      "PTP_Ploop": "HCSAGCGR",
+      "PTP_Qloop": "QTKEQ"
+    },
+    "PTPN22": {
+      "N_SH2_FLxR": "N/A",
+      "C_SH2_FLxR": "N/A",
+      "PTP_WPD": "WPDHD",
+      "PTP_Ploop": "HCSAGCGR",
+      "PTP_Qloop": "QTQEQ"
+    }
+  },
+  "shp2_vs_shp1_conservation": {
+    "Tunnel": {
+      "n_residues": 16,
+      "identical_to_SHP1": 12,
+      "pct_identical_to_SHP1": 75.0,
+      "divergent_vs_SHP1": [
+        "F113Y",
+        "T218A",
+        "T253S",
+        "P491Q"
+      ]
+    },
+    "Latch": {
+      "n_residues": 13,
+      "identical_to_SHP1": 7,
+      "pct_identical_to_SHP1": 53.8,
+      "divergent_vs_SHP1": [
+        "Q79E",
+        "E83Q",
+        "H84Q",
+        "Y263H",
+        "S264Q",
+        "K266L"
+      ]
+    },
+    "Groove": {
+      "n_residues": 14,
+      "identical_to_SHP1": 12,
+      "pct_identical_to_SHP1": 85.7,
+      "divergent_vs_SHP1": [
+        "Q256K",
+        "C259V"
+      ]
+    },
+    "Full_1_525": {
+      "n_residues": 525,
+      "identical_to_SHP1": 312,
+      "pct_identical_to_SHP1": 59.4,
+      "divergent_from_SHP1": 213,
+      "pct_divergent_from_SHP1": 40.6
+    },
+    "Latch_vs_Tunnel_divergence_comparison": {
+      "latch_divergent_frac": 0.4615,
+      "latch_divergent_pct": 46.2,
+      "tunnel_divergent_frac": 0.25,
+      "tunnel_divergent_pct": 25.0,
+      "fold_ratio_latch_over_tunnel": 1.85,
+      "fisher_exact": {
+        "a": 6,
+        "b": 7,
+        "c": 4,
+        "d": 12,
+        "odds_ratio": 2.571,
+        "ci95_low": 0.534,
+        "ci95_high": 12.378,
+        "fisher_p": 0.2701363603912329,
+        "haldane_correction": false
+      },
+      "note": "Descriptive 1.85-fold higher sequence divergence in Latch (46.2%) vs Tunnel (25.0%) is not statistically significant at small pocket sample sizes (two-sided Fisher p = 0.270) and compares to 40.6% background divergence across residues 1-525."
+    }
+  },
+  "clinvar_3d_statistics": {
+    "total_clinvar_snv_records": 1338,
+    "total_missense_records_parsed": 663,
+    "unique_missense_substitutions": 645,
+    "modeled_in_4dgp_3d": 543,
+    "class_counts_modeled": {
+      "VUS": 370,
+      "Pathogenic_LP": 123,
+      "Conflicting": 37,
+      "Benign_LB": 8,
+      "Other": 5
+    },
+    "distance_precision_note": "All Mann-Whitney U and Fisher exact tests are computed on full double-precision unrounded 3D distances.",
+    "autoinhib_interface_Path_vs_NonPath": {
+      "n1": 123,
+      "median1_a": 3.58,
+      "iqr1_a": [
+        3.0,
+        6.45
+      ],
+      "n2": 378,
+      "median2_a": 17.09,
+      "iqr2_a": [
+        10.33,
+        23.16
+      ],
+      "u_stat": 5156.5,
+      "rank_biserial_r": 0.778,
+      "p_value": 1.7777082521909284e-38
+    },
+    "autoinhib_interface_Path_vs_VUS": {
+      "n1": 123,
+      "median1_a": 3.58,
+      "iqr1_a": [
+        3.0,
+        6.45
+      ],
+      "n2": 370,
+      "median2_a": 17.09,
+      "iqr2_a": [
+        10.13,
+        23.16
+      ],
+      "u_stat": 5096.5,
+      "rank_biserial_r": 0.776,
+      "p_value": 4.443179026540215e-38
+    },
+    "autoinhib_interface_Path_vs_Benign": {
+      "n1": 123,
+      "median1_a": 3.58,
+      "iqr1_a": [
+        3.0,
+        6.45
+      ],
+      "n2": 8,
+      "median2_a": 17.38,
+      "iqr2_a": [
+        15.84,
+        22.69
+      ],
+      "u_stat": 60.0,
+      "rank_biserial_r": 0.878,
+      "p_value": 3.32816723666312e-05
+    },
+    "autoinhib_le5A_Path_vs_NonPath_fisher": {
+      "a": 80,
+      "b": 43,
+      "c": 29,
+      "d": 349,
+      "odds_ratio": 22.39,
+      "ci95_low": 13.18,
+      "ci95_high": 38.036,
+      "fisher_p": 1.527280520232861e-36,
+      "haldane_correction": false
+    },
+    "nearest_allosteric_le8A_Path_vs_NonPath_fisher": {
+      "a": 65,
+      "b": 58,
+      "c": 60,
+      "d": 318,
+      "odds_ratio": 5.94,
+      "ci95_low": 3.792,
+      "ci95_high": 9.304,
+      "fisher_p": 5.802164763488015e-15,
+      "haldane_correction": false
+    },
+    "groove_8s07_Path_vs_NonPath_mwu": {
+      "n1": 123,
+      "median1_a": 11.27,
+      "iqr1_a": [
+        8.82,
+        14.59
+      ],
+      "n2": 378,
+      "median2_a": 22.41,
+      "iqr2_a": [
+        15.64,
+        29.61
+      ],
+      "u_stat": 8029.5,
+      "rank_biserial_r": 0.655,
+      "p_value": 1.0184552980802876e-27
+    },
+    "tunnel_7jvm_Path_vs_NonPath_mwu": {
+      "n1": 123,
+      "median1_a": 16.41,
+      "iqr1_a": [
+        12.8,
+        19.65
+      ],
+      "n2": 378,
+      "median2_a": 19.51,
+      "iqr2_a": [
+        13.87,
+        28.01
+      ],
+      "u_stat": 16084.5,
+      "rank_biserial_r": 0.308,
+      "p_value": 2.8144668653209394e-07
+    },
+    "latch_29cy_Path_vs_NonPath_mwu": {
+      "n1": 123,
+      "median1_a": 11.99,
+      "iqr1_a": [
+        7.14,
+        18.97
+      ],
+      "n2": 378,
+      "median2_a": 26.09,
+      "iqr2_a": [
+        18.76,
+        32.43
+      ],
+      "u_stat": 8607.5,
+      "rank_biserial_r": 0.63,
+      "p_value": 8.935862434535709e-26
+    },
+    "cys459_Path_vs_NonPath_mwu": {
+      "n1": 123,
+      "median1_a": 11.91,
+      "iqr1_a": [
+        8.06,
+        17.55
+      ],
+      "n2": 378,
+      "median2_a": 23.33,
+      "iqr2_a": [
+        17.13,
+        32.01
+      ],
+      "u_stat": 8825.5,
+      "rank_biserial_r": 0.62,
+      "p_value": 4.621973252059721e-25
+    },
+    "residue_level_deduplicated_disjoint": {
+      "unique_pathogenic_positions": 57,
+      "unique_nonpath_disjoint_positions": 233,
+      "autoinhib_interface_mwu": {
+        "n1": 57,
+        "median1_a": 4.4,
+        "iqr1_a": [
+          3.43,
+          9.13
+        ],
+        "n2": 233,
+        "median2_a": 17.28,
+        "iqr2_a": [
+          11.2,
+          23.12
+        ],
+        "u_stat": 1764.5,
+        "rank_biserial_r": 0.734,
+        "p_value": 8.614881912504542e-18
+      },
+      "autoinhib_le5A_fisher": {
+        "a": 31,
+        "b": 26,
+        "c": 12,
+        "d": 221,
+        "odds_ratio": 21.958,
+        "ci95_low": 10.061,
+        "ci95_high": 47.925,
+        "fisher_p": 1.0740445385549416e-16,
+        "haldane_correction": false
+      },
+      "groove_8s07_mwu": {
+        "n1": 57,
+        "median1_a": 12.64,
+        "iqr1_a": [
+          9.16,
+          17.15
+        ],
+        "n2": 233,
+        "median2_a": 22.75,
+        "iqr2_a": [
+          16.51,
+          29.61
+        ],
+        "u_stat": 2619.0,
+        "rank_biserial_r": 0.606,
+        "p_value": 1.3866873330302578e-12
+      },
+      "latch_29cy_mwu": {
+        "n1": 57,
+        "median1_a": 13.98,
+        "iqr1_a": [
+          8.06,
+          20.17
+        ],
+        "n2": 233,
+        "median2_a": 25.92,
+        "iqr2_a": [
+          19.3,
+          32.97
+        ],
+        "u_stat": 2837.0,
+        "rank_biserial_r": 0.573,
+        "p_value": 2.066606228969541e-11
+      },
+      "tunnel_7jvm_mwu": {
+        "n1": 57,
+        "median1_a": 17.67,
+        "iqr1_a": [
+          12.9,
+          20.94
+        ],
+        "n2": 233,
+        "median2_a": 20.52,
+        "iqr2_a": [
+          14.36,
+          29.18
+        ],
+        "u_stat": 4709.0,
+        "rank_biserial_r": 0.291,
+        "p_value": 0.0006674770112865895
+      },
+      "nearest_allosteric_le8A_fisher": {
+        "a": 27,
+        "b": 30,
+        "c": 34,
+        "d": 199,
+        "odds_ratio": 5.268,
+        "ci95_low": 2.793,
+        "ci95_high": 9.935,
+        "fisher_p": 6.572779408202416e-07,
+        "haldane_correction": false
+      }
+    },
+    "nsml_leopard_catalytic_lof_subset": {
+      "count_in_pathogenic_lp": 17,
+      "variants": [
+        "A461S",
+        "A461T",
+        "G464A",
+        "Q506P",
+        "Q510E",
+        "Q510H",
+        "Q510K",
+        "Q510P",
+        "Q510R",
+        "R465W",
+        "R498L",
+        "R498Q",
+        "R498W",
+        "T468M",
+        "T468P",
+        "Y279C",
+        "Y279S"
+      ],
+      "biological_note": "Pathogenic_LP combines constitutive gain-of-function Noonan/JMML variants with catalytically impaired Noonan Syndrome with Multiple Lentigines (NSML/LEOPARD) PTP-domain variants that still destabilize the closed autoinhibitory conformation."
+    },
+    "somatic_conflicting_note": "Somatic leukemia hotspots E76K, D61Y, and G60R are annotated as 'Conflicting classifications of pathogenicity' in ClinVar's germline_classification pipeline because they are predominantly somatic/embryonic-lethal rather than constitutional germline alleles.",
+    "canonical_gof_and_leopard_hotspots": [
+      {
+        "variant": "G60R",
+        "res_num": 60,
+        "wt_aa": "G",
+        "alt_aa": "R",
+        "clinvar_uid": "372590",
+        "clinvar_raw": "Conflicting classifications of pathogenicity",
+        "clinvar_class": "Conflicting",
+        "traits": "not provided; RASopathy",
+        "domain": "N-SH2_core",
+        "dist_autoinhib_iface_a": 2.97,
+        "dist_tunnel_7jvm_a": 18.19,
+        "dist_latch_29cy_a": 17.35,
+        "dist_latch_6bmr_a": 17.31,
+        "dist_groove_8s07_a": 11.27,
+        "dist_nearest_allosteric_a": 11.27,
+        "dist_cys459_a": 6.19,
+        "open_6crf_ca_shift_a": 41.4
+      },
+      {
+        "variant": "D61Y",
+        "res_num": 61,
+        "wt_aa": "D",
+        "alt_aa": "Y",
+        "clinvar_uid": "228392",
+        "clinvar_raw": "Conflicting classifications of pathogenicity",
+        "clinvar_class": "Conflicting",
+        "traits": "not provided; RASopathy; Noonan syndrome 1",
+        "domain": "N-SH2_core",
+        "dist_autoinhib_iface_a": 3.3,
+        "dist_tunnel_7jvm_a": 19.65,
+        "dist_latch_29cy_a": 13.41,
+        "dist_latch_6bmr_a": 13.4,
+        "dist_groove_8s07_a": 12.49,
+        "dist_nearest_allosteric_a": 12.49,
+        "dist_cys459_a": 5.37,
+        "open_6crf_ca_shift_a": 42.07
+      },
+      {
+        "variant": "Y62D",
+        "res_num": 62,
+        "wt_aa": "Y",
+        "alt_aa": "D",
+        "clinvar_uid": "13329",
+        "clinvar_raw": "Pathogenic",
+        "clinvar_class": "Pathogenic_LP",
+        "traits": "RASopathy",
+        "domain": "N-SH2_core",
+        "dist_autoinhib_iface_a": 2.99,
+        "dist_tunnel_7jvm_a": 19.63,
+        "dist_latch_29cy_a": 11.81,
+        "dist_latch_6bmr_a": 11.74,
+        "dist_groove_8s07_a": 10.61,
+        "dist_nearest_allosteric_a": 10.61,
+        "dist_cys459_a": 7.95,
+        "open_6crf_ca_shift_a": 45.01
+      },
+      {
+        "variant": "A72V",
+        "res_num": 72,
+        "wt_aa": "A",
+        "alt_aa": "V",
+        "clinvar_uid": "41443",
+        "clinvar_raw": "Pathogenic/Likely pathogenic",
+        "clinvar_class": "Pathogenic_LP",
+        "traits": "not provided; RASopathy",
+        "domain": "N-SH2_core",
+        "dist_autoinhib_iface_a": 3.01,
+        "dist_tunnel_7jvm_a": 15.25,
+        "dist_latch_29cy_a": 7.76,
+        "dist_latch_6bmr_a": 7.63,
+        "dist_groove_8s07_a": 8.8,
+        "dist_nearest_allosteric_a": 7.76,
+        "dist_cys459_a": 11.19,
+        "open_6crf_ca_shift_a": 41.67
+      },
+      {
+        "variant": "T73I",
+        "res_num": 73,
+        "wt_aa": "T",
+        "alt_aa": "I",
+        "clinvar_uid": "13334",
+        "clinvar_raw": "Pathogenic",
+        "clinvar_class": "Pathogenic_LP",
+        "traits": "PTPN11-related disorder; Noonan syndrome and Noonan-related syndrome; Cardiovascular phenotype",
+        "domain": "N-SH2_core",
+        "dist_autoinhib_iface_a": 3.31,
+        "dist_tunnel_7jvm_a": 13.03,
+        "dist_latch_29cy_a": 9.23,
+        "dist_latch_6bmr_a": 8.94,
+        "dist_groove_8s07_a": 6.53,
+        "dist_nearest_allosteric_a": 6.53,
+        "dist_cys459_a": 13.23,
+        "open_6crf_ca_shift_a": 40.48
+      },
+      {
+        "variant": "E76K",
+        "res_num": 76,
+        "wt_aa": "E",
+        "alt_aa": "K",
+        "clinvar_uid": "13336",
+        "clinvar_raw": "Conflicting classifications of pathogenicity",
+        "clinvar_class": "Conflicting",
+        "traits": "PTPN11-related disorder; not provided; RASopathy",
+        "domain": "N-SH2_core",
+        "dist_autoinhib_iface_a": 2.95,
+        "dist_tunnel_7jvm_a": 15.12,
+        "dist_latch_29cy_a": 5.35,
+        "dist_latch_6bmr_a": 5.28,
+        "dist_groove_8s07_a": 7.41,
+        "dist_nearest_allosteric_a": 5.35,
+        "dist_cys459_a": 14.4,
+        "open_6crf_ca_shift_a": 46.61
+      },
+      {
+        "variant": "E139D",
+        "res_num": 139,
+        "wt_aa": "E",
+        "alt_aa": "D",
+        "clinvar_uid": "40513",
+        "clinvar_raw": "Pathogenic",
+        "clinvar_class": "Pathogenic_LP",
+        "traits": "Noonan syndrome",
+        "domain": "C-SH2",
+        "dist_autoinhib_iface_a": 10.53,
+        "dist_tunnel_7jvm_a": 7.28,
+        "dist_latch_29cy_a": 34.32,
+        "dist_latch_6bmr_a": 34.5,
+        "dist_groove_8s07_a": 17.15,
+        "dist_nearest_allosteric_a": 7.28,
+        "dist_cys459_a": 36.66,
+        "open_6crf_ca_shift_a": 19.16
+      },
+      {
+        "variant": "Y279C",
+        "res_num": 279,
+        "wt_aa": "Y",
+        "alt_aa": "C",
+        "clinvar_uid": "13328",
+        "clinvar_raw": "Pathogenic",
+        "clinvar_class": "Pathogenic_LP",
+        "traits": "RASopathy",
+        "domain": "PTP",
+        "dist_autoinhib_iface_a": 3.43,
+        "dist_tunnel_7jvm_a": 25.08,
+        "dist_latch_29cy_a": 7.01,
+        "dist_latch_6bmr_a": 7.2,
+        "dist_groove_8s07_a": 18.38,
+        "dist_nearest_allosteric_a": 7.01,
+        "dist_cys459_a": 8.0,
+        "open_6crf_ca_shift_a": 1.16
+      },
+      {
+        "variant": "N308D",
+        "res_num": 308,
+        "wt_aa": "N",
+        "alt_aa": "D",
+        "clinvar_uid": "13326",
+        "clinvar_raw": "Pathogenic",
+        "clinvar_class": "Pathogenic_LP",
+        "traits": "Noonan syndrome",
+        "domain": "PTP",
+        "dist_autoinhib_iface_a": 9.38,
+        "dist_tunnel_7jvm_a": 18.5,
+        "dist_latch_29cy_a": 11.67,
+        "dist_latch_6bmr_a": 11.69,
+        "dist_groove_8s07_a": 19.09,
+        "dist_nearest_allosteric_a": 11.67,
+        "dist_cys459_a": 11.91,
+        "open_6crf_ca_shift_a": 0.33
+      },
+      {
+        "variant": "T468M",
+        "res_num": 468,
+        "wt_aa": "T",
+        "alt_aa": "M",
+        "clinvar_uid": "13331",
+        "clinvar_raw": "Pathogenic",
+        "clinvar_class": "Pathogenic_LP",
+        "traits": "Noonan syndrome with multiple lentigines",
+        "domain": "PTP",
+        "dist_autoinhib_iface_a": 6.32,
+        "dist_tunnel_7jvm_a": 15.25,
+        "dist_latch_29cy_a": 20.42,
+        "dist_latch_6bmr_a": 20.46,
+        "dist_groove_8s07_a": 13.26,
+        "dist_nearest_allosteric_a": 13.26,
+        "dist_cys459_a": 7.67,
+        "open_6crf_ca_shift_a": 0.2
+      },
+      {
+        "variant": "Q506P",
+        "res_num": 506,
+        "wt_aa": "Q",
+        "alt_aa": "P",
+        "clinvar_uid": "40563",
+        "clinvar_raw": "Pathogenic",
+        "clinvar_class": "Pathogenic_LP",
+        "traits": "RASopathy",
+        "domain": "PTP",
+        "dist_autoinhib_iface_a": 2.98,
+        "dist_tunnel_7jvm_a": 12.9,
+        "dist_latch_29cy_a": 13.23,
+        "dist_latch_6bmr_a": 13.15,
+        "dist_groove_8s07_a": 6.08,
+        "dist_nearest_allosteric_a": 6.08,
+        "dist_cys459_a": 7.69,
+        "open_6crf_ca_shift_a": 0.68
+      }
+    ]
+  }
+}

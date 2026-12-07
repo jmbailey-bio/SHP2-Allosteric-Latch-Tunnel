@@ -1,0 +1,5 @@
+drug,brand,dailymed_setid,dailymed_spl_published_date,has_boxed_warning,warn_edema_effusion,warn_retinal_ocular,warn_anterior_ocular_keratitis,ocular_warning_scope,warn_cpk_myopathy,warn_hepatotoxicity,warn_qtc_arrhythmia,warn_ild_pneumonitis,warn_cardiomyopathy_lvef,warn_cytopenia
+TRAMETINIB,MEKINIST,0002ad27-779d-42ab-83b5-bc65453412a1,"May 20, 2026",0,0,1,0,Retinal_RVO_RPED (5.6 Ocular Toxicities),0,0,0,1,1,0
+SOTORASIB,LUMAKRAS,c80a362c-7ac3-4894-a076-0691e68ef8c1,"Nov 09, 2026",0,0,0,0,None,0,1,0,1,0,0
+ADAGRASIB,KRAZATI,0b8bf078-34c2-4f45-9012-38a8ac082b01,"Oct 23, 2026",0,0,0,0,None,0,1,1,1,0,0
+OSIMERTINIB,TAGRISSO,5e81b4a7-b971-45e1-9c31-29cea8c87ce7,"Sep 25, 2026",0,0,0,1,Anterior_Corneal (5.4 Keratitis; non-retinal),1,0,1,1,1,1
