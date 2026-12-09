@@ -1,5 +1,7 @@
 # Tripartite Allosteric Mapping, Genetic Constraint, and Combination-Partner Pharmacovigilance of Human SHP2
 
+Not yet passed internal AI review.
+
 [![Verified Reproducible](https://github.com/jmbailey-bio/SHP2-Allosteric-Latch-Tunnel/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/SHP2-Allosteric-Latch-Tunnel/actions/workflows/verify.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24945966.svg)](https://doi.org/10.5281/zenodo.24945966)
 
